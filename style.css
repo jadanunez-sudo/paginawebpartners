@@ -10771,3 +10771,398 @@ iframe {
 
 }
 
+
+/* =========================================
+   CORRECCION RESPONSIVE GENERAL - PARTNERS
+========================================= */
+
+html,
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* =========================================
+   TABLETS Y CELULARES
+========================================= */
+
+@media screen and (max-width: 1024px) {
+
+    /* BARRA SUPERIOR */
+
+    .barra-superior {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .barra-superior .info {
+        min-width: 0;
+        font-size: 12px;
+        white-space: normal;
+    }
+
+    /* ENCABEZADO */
+
+    header {
+        position: relative;
+        display: flex !important;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 15px 20px !important;
+    }
+
+    header .logo {
+        width: auto !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        text-align: center;
+    }
+
+    header .logo img {
+        width: 80px !important;
+        height: auto !important;
+    }
+
+    header .logo p {
+        font-size: 12px !important;
+    }
+
+    /* MENU HAMBURGUESA */
+
+    .menu-toggle {
+        display: flex !important;
+        justify-content: center;
+        align-items: center;
+        width: 45px;
+        height: 45px;
+        background: transparent;
+        color: #e06acd;
+        border: 1px solid #e06acd;
+        border-radius: 6px;
+        font-size: 30px;
+        cursor: pointer;
+    }
+
+    header nav {
+        display: none !important;
+        position: static !important;
+        flex-direction: column;
+        align-items: center;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        height: auto !important;
+        margin: 15px 0 0 !important;
+        padding: 10px !important;
+        background-color: #2c2929;
+        gap: 0 !important;
+    }
+
+    header nav.activo {
+        display: flex !important;
+    }
+
+    header nav a {
+        display: block;
+        width: 100%;
+        font-size: 14px !important;
+        padding: 15px 10px;
+        text-align: center;
+        white-space: normal !important;
+        border-bottom: 1px solid #51424e;
+    }
+
+    /* CONTENEDORES PRINCIPALES */
+
+    main,
+    #inicio,
+    .contenedor,
+    .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    /* BANNER PRINCIPAL */
+
+    .banner,
+    .hero {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .banner img,
+    .hero img {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto;
+    }
+
+    /* ESTADISTICAS */
+
+    .estadisticas,
+    .stats {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        gap: 15px;
+        padding: 25px 10px !important;
+    }
+
+    .estadisticas > *,
+    .stats > * {
+        width: 100% !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        text-align: center;
+    }
+
+    .estadisticas h2,
+    .stats h2,
+    .estadisticas h3,
+    .stats h3 {
+        font-size: clamp(22px, 4vw, 38px) !important;
+    }
+
+    .estadisticas p,
+    .stats p {
+        font-size: 12px !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        width: 100% !important;
+        height: auto !important;
+        padding: 30px 20px !important;
+    }
+
+    .footer-contenedor {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        gap: 25px;
+    }
+
+    .footer-logo {
+        grid-column: 1 / -1;
+        text-align: center;
+    }
+
+    .footer-imagen {
+        width: 160px !important;
+        height: auto !important;
+    }
+
+    .footer-servicios,
+    .footer-contacto {
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .footer-info p,
+    .footer-info a {
+        overflow-wrap: anywhere;
+    }
+
+    .footer-copyright {
+        display: flex !important;
+        flex-direction: column;
+        align-items: center;
+        width: 100% !important;
+        height: auto !important;
+        padding: 20px 15px;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .copyright-texto {
+        width: 100% !important;
+        font-size: 12px !important;
+        white-space: normal !important;
+    }
+
+    .footer-pagos {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center;
+        align-items: center;
+        width: 100% !important;
+        max-width: 100% !important;
+        gap: 8px;
+    }
+
+    .footer-pagos img {
+        width: 30px !important;
+        height: 22px !important;
+        min-width: 30px !important;
+        object-fit: contain !important;
+        flex: 0 0 30px !important;
+    }
+}
+
+/* =========================================
+   CELULARES
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+    .barra-superior {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px !important;
+        gap: 8px;
+    }
+
+    .barra-superior .info {
+        width: 100%;
+        justify-content: center;
+        font-size: 11px !important;
+        text-align: center;
+    }
+
+    .barra-superior .redes {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    header {
+        padding: 12px 15px !important;
+    }
+
+    header .logo img {
+        width: 65px !important;
+    }
+
+    header .logo p {
+        font-size: 11px !important;
+    }
+
+    /* BANNER */
+
+    .banner,
+    .hero {
+        max-width: 100% !important;
+        margin: 0 auto !important;
+    }
+
+    .banner h1,
+    .hero h1 {
+        font-size: clamp(23px, 6vw, 32px) !important;
+        text-align: center;
+    }
+
+    .banner h2,
+    .hero h2 {
+        font-size: 18px !important;
+        text-align: center;
+    }
+
+    .banner-contenido,
+    .banner-texto,
+    .hero-contenido {
+        max-width: 100% !important;
+        padding: 10px;
+    }
+
+    /* ESTADISTICAS EN UNA COLUMNA */
+
+    .estadisticas,
+    .stats {
+        grid-template-columns: 1fr !important;
+        gap: 25px;
+        padding: 30px 15px !important;
+    }
+
+    .estadisticas h2,
+    .stats h2,
+    .estadisticas h3,
+    .stats h3 {
+        font-size: 35px !important;
+    }
+
+    /* SERVICIOS */
+
+    .servicios-grid,
+    .servicios-contenedor {
+        grid-template-columns: 1fr !important;
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    .servicio-card {
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    /* FOOTER EN UNA COLUMNA */
+
+    .footer-contenedor {
+        grid-template-columns: 1fr !important;
+        text-align: center;
+    }
+
+    .footer-logo,
+    .footer-servicios,
+    .footer-contacto {
+        width: 100% !important;
+        text-align: center;
+    }
+
+    .footer-info {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .footer-redes-iconos {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .footer-imagen {
+        width: 140px !important;
+    }
+
+    .footer-copyright {
+        text-align: center;
+    }
+}
