@@ -199,34 +199,57 @@
     <!-- ENCABEZADO PRINCIPAL -->
     <!-- ===================================== -->
 
-    <header>
+<!-- ENCABEZADO PRINCIPAL -->
 
-        <div class="logo">
+<header class="header-principal">
+
+    <div class="logo">
+
+        <a href="index.html">
             <img src="img/LOGO.png"
-                 alt="Logo Escuela de Manejo PARTNERS">
+                 alt="Escuela de Manejo PARTNERS">
+        </a>
 
-            <p>¡Aprobamos Contigo!</p>
-        </div>
+        <p>¡Aprobamos Contigo!</p>
+
+    </div>
+
+    <!-- BOTON MENU PARA CELULARES Y TABLETS -->
+
+    <button class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Abrir menú"
+            aria-controls="menu-principal"
+            aria-expanded="false">
+
+        <i class="bi bi-list"></i>
+
+    </button>
+
+    <!-- MENU DE NAVEGACION -->
+
+    <nav id="menu-principal"
+         class="menu-principal">
+
+        <a href="index.html">INICIO</a>
+
+        <a href="nosotros.html">NOSOTROS</a>
+
+        <a href="servicios.html">
+            SERVICIOS QUE OFRECEMOS
+        </a>
+
+       
+        <a href="testimonios.html">TESTIMONIOS</a>
 
 
+        <a href="contacto.html">CONTÁCTANOS</a>
 
-<!-- MENU DE NAVEGACION -->
+    </nav>
 
-<nav>
+</header>
 
-    <a href="index.html">INICIO</a>
-
-    <a href="nosotros.html">NOSOTROS</a>
-
-    <a href="servicios.html">SERVICIOS QUE OFRECEMOS</a>
-
-    <a href="testimonios.html">TESTIMONIOS</a>
-
-    <a href="contacto.html">CONTÁCTANOS</a>
-
-</nav>
-
-        </header>
 
     <!-- ===================================== -->
     <!-- CONTENIDO PRINCIPAL -->

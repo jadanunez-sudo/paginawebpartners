@@ -62,3 +62,115 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+
+/* =========================================
+   MENU RESPONSIVE - PARTNERS
+========================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const botonMenu =
+        document.getElementById("menu-toggle");
+
+    const menu =
+        document.getElementById("menu-principal");
+
+    if (!botonMenu || !menu) return;
+
+    const icono = botonMenu.querySelector("i");
+
+
+    // ABRIR O CERRAR MENU
+
+    function cambiarMenu(abierto) {
+
+        menu.classList.toggle("activo", abierto);
+
+        botonMenu.setAttribute(
+            "aria-expanded",
+            String(abierto)
+        );
+
+        botonMenu.setAttribute(
+            "aria-label",
+            abierto ? "Cerrar menú" : "Abrir menú"
+        );
+
+        if (icono) {
+
+            icono.classList.toggle("bi-list", !abierto);
+
+            icono.classList.toggle("bi-x-lg", abierto);
+
+        }
+
+    }
+
+
+    // CLICK EN EL BOTON
+
+    botonMenu.addEventListener("click", function () {
+
+        cambiarMenu(
+            !menu.classList.contains("activo")
+        );
+
+    });
+
+
+    // CERRAR AL SELECCIONAR UNA PAGINA
+
+    menu.querySelectorAll("a").forEach(function (enlace) {
+
+        enlace.addEventListener("click", function () {
+
+            cambiarMenu(false);
+
+        });
+
+    });
+
+
+    // CERRAR AL HACER CLICK FUERA
+
+    document.addEventListener("click", function (event) {
+
+        if (!menu.contains(event.target) &&
+            !botonMenu.contains(event.target)) {
+
+            cambiarMenu(false);
+
+        }
+
+    });
+
+
+    // CERRAR CON LA TECLA ESCAPE
+
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape" &&
+            menu.classList.contains("activo")) {
+
+            cambiarMenu(false);
+
+            botonMenu.focus();
+
+        }
+
+    });
+
+
+    // RESTABLECER EN COMPUTADORAS
+
+    window.addEventListener("resize", function () {
+
+        if (window.innerWidth > 1024) {
+
+            cambiarMenu(false);
+
+        }
+
+    });
+
+});
