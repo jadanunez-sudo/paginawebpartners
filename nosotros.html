@@ -128,52 +128,57 @@
          ENCABEZADO PRINCIPAL
     ========================================= -->
 
-    <header>
+   
+<!-- ENCABEZADO PRINCIPAL RESPONSIVE -->
 
-        <div class="logo">
+<header class="header-principal">
 
-            <a href="index.html">
+    <div class="logo">
 
-                <img src="img/LOGO.png"
-                     alt="Escuela de Manejo PARTNERS">
+        <a href="index.html">
+            <img src="img/LOGO.png"
+                 alt="Escuela de Manejo PARTNERS">
+        </a>
 
-            </a>
+        <p>¡Aprobamos Contigo!</p>
 
-            <p>¡Aprobamos Contigo!</p>
+    </div>
 
-        </div>
+    <!-- MENU HAMBURGUESA -->
 
-        <!-- MENU DE NAVEGACION -->
+    <button type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Abrir menú"
+            aria-controls="menu-principal"
+            aria-expanded="false">
 
-        <nav>
+        ☰
 
-            <a href="index.html">
-                INICIO
-            </a>
+    </button>
 
-            <a href="nosotros.html"
-               class="menu-activo"
-               aria-current="page">
-                NOSOTROS
-            </a>
+    <!-- MENU DE NAVEGACION -->
 
-            <a href="servicios.html">
-                SERVICIOS QUE OFRECEMOS
-            </a>
-     
-            <a href="testimonios.html">
-                TESTIMONIOS
-            </a>
+    <nav id="menu-principal" class="menu-principal">
+
+        <a href="index.html">INICIO</a>
+
+        <a href="nosotros.html">NOSOTROS</a>
+
+        <a href="servicios.html">
+            SERVICIOS QUE OFRECEMOS
+        </a>
+
+       
+
+        <a href="testimonios.html">TESTIMONIOS</a>
 
 
-            <a href="contacto.html">
-                CONTÁCTANOS
-            </a>
+        <a href="contacto.html">CONTÁCTANOS</a>
 
-        </nav>
+    </nav>
 
-    </header>
-
+</header>
 
     <!-- =========================================
          CONTENIDO EXCLUSIVO DE NOSOTROS
@@ -655,7 +660,7 @@
         </div>
 
     </div>
-
+<script src="script.js?v=4"></script>
 </body>
 
 </html>

@@ -11304,3 +11304,111 @@ iframe {
         margin: 0 auto !important;
     }
 }
+
+/* =========================================
+   MENU RESPONSIVE PARA TODAS LAS PAGINAS
+========================================= */
+
+/* COMPUTADORAS */
+
+.header-principal .menu-toggle {
+    display: none !important;
+}
+
+/* TABLETS Y CELULARES */
+
+@media screen and (max-width: 1024px) {
+
+    .header-principal {
+        position: relative;
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        height: auto !important;
+        padding: 15px 20px !important;
+        background-color: #2c2929;
+    }
+
+    .header-principal .logo {
+        width: auto !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        text-align: center;
+    }
+
+    .header-principal .logo img {
+        width: 70px !important;
+        height: auto !important;
+    }
+
+    .header-principal .logo p {
+        font-size: 12px !important;
+    }
+
+    /* BOTON HAMBURGUESA */
+
+    .header-principal .menu-toggle {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 45px;
+        height: 45px;
+        padding: 0;
+        margin: 0;
+        background: transparent;
+        color: #e06acd;
+        border: 1px solid #e06acd;
+        border-radius: 6px;
+        font-size: 28px;
+        cursor: pointer;
+    }
+
+    /* MENU CERRADO */
+
+    .header-principal .menu-principal {
+        display: none !important;
+        position: static !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        flex: 0 0 100%;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        height: auto !important;
+        margin: 15px 0 0 !important;
+        padding: 0 !important;
+        background-color: #2c2929;
+        gap: 0 !important;
+    }
+
+    /* MENU ABIERTO */
+
+    .header-principal .menu-principal.activo {
+        display: flex !important;
+    }
+
+    /* ENLACES */
+
+    .header-principal .menu-principal a {
+        display: block;
+        width: 100% !important;
+        padding: 15px 10px !important;
+        color: #ffffff;
+        font-size: 14px !important;
+        text-align: center;
+        text-decoration: none;
+        white-space: normal !important;
+        border-bottom: 1px solid #51424e;
+    }
+
+    .header-principal .menu-principal a:hover,
+    .header-principal .menu-principal a.menu-activo {
+        color: #e06acd;
+        background-color: #171515;
+    }
+}

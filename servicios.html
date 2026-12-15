@@ -122,45 +122,54 @@
          ENCABEZADO PRINCIPAL
     ===================================== -->
 
-    <header>
+ <header class="header-principal">
 
-        <div class="logo">
+    <div class="logo">
 
-            <a href="index.html">
+        <a href="index.html">
+            <img src="img/LOGO.png"
+                 alt="Escuela de Manejo PARTNERS">
+        </a>
 
-                <img src="img/LOGO.png"
-                     alt="Escuela de Manejo PARTNERS">
+        <p>¡Aprobamos Contigo!</p>
 
-            </a>
+    </div>
 
-            <p>¡Aprobamos Contigo!</p>
+    <!-- MENU HAMBURGUESA -->
 
-        </div>
+    <button type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Abrir menú"
+            aria-controls="menu-principal"
+            aria-expanded="false">
 
-        <!-- MENU DE NAVEGACION -->
+        ☰
 
-        <nav>
+    </button>
 
-            <a href="index.html">INICIO</a>
+    <!-- MENU DE NAVEGACION -->
 
-            <a href="nosotros.html">NOSOTROS</a>
+    <nav id="menu-principal" class="menu-principal">
 
-            <a href="servicios.html"
-               class="menu-activo"
-               aria-current="page">
+        <a href="index.html">INICIO</a>
 
-                SERVICIOS QUE OFRECEMOS
+        <a href="nosotros.html">NOSOTROS</a>
 
-            </a>
+        <a href="servicios.html">
+            SERVICIOS QUE OFRECEMOS
+        </a>
 
-            <a href="testimonios.html">TESTIMONIOS</a>
+       
 
-            <a href="contacto.html">CONTÁCTANOS</a>
+        <a href="testimonios.html">TESTIMONIOS</a>
 
-        </nav>
 
-    </header>
+        <a href="contacto.html">CONTÁCTANOS</a>
 
+    </nav>
+
+</header>
 
     <!-- =====================================
          CONTENIDO PRINCIPAL
@@ -638,6 +647,7 @@
         </div>
 
     </div>
+    <script src="script.js?v=4"></script>
 
 </body>
 
