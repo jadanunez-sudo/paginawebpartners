@@ -11166,3 +11166,141 @@ iframe {
         text-align: center;
     }
 }
+
+
+/* =========================================
+   RESPONSIVE - POR QUE ELEGIR PARTNERS
+========================================= */
+
+/* CONTENEDOR PRINCIPAL */
+
+.beneficios-responsive {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    box-sizing: border-box;
+    background-color: #cc95c6;
+}
+
+/* DISTRIBUCION DE LAS TARJETAS */
+
+.beneficios-grid-responsive {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    gap: 30px;
+    margin: 0 auto !important;
+    box-sizing: border-box;
+}
+
+.beneficios-grid-responsive > * {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media screen and (max-width: 1024px) {
+
+    .beneficios-responsive {
+        padding: 30px 20px !important;
+        margin: 0 auto !important;
+    }
+
+    .beneficios-grid-responsive {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 30px;
+        padding: 0 !important;
+    }
+
+    .beneficios-grid-responsive img {
+        display: block;
+        width: 110px !important;
+        max-width: 100%;
+        height: auto !important;
+        margin: 0 auto 15px !important;
+    }
+
+    .beneficios-grid-responsive h3,
+    .beneficios-grid-responsive h4 {
+        font-size: 22px !important;
+        text-align: center;
+    }
+
+    .beneficios-grid-responsive p {
+        font-size: 16px !important;
+        line-height: 1.7;
+        color: #222222 !important;
+        text-align: left !important;
+        overflow-wrap: break-word;
+    }
+}
+
+
+/* =========================================
+   CELULARES
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+    .beneficios-responsive {
+        width: 100% !important;
+        padding: 30px 20px !important;
+        background-color: #cc95c6 !important;
+    }
+
+    .beneficios-responsive h2 {
+        width: 100% !important;
+        font-size: 25px !important;
+        line-height: 1.4;
+        text-align: center !important;
+        margin: 0 0 30px !important;
+    }
+
+    .beneficios-grid-responsive {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 35px !important;
+    }
+
+    .beneficios-grid-responsive > * {
+        position: static !important;
+        width: 100% !important;
+        padding: 15px !important;
+        text-align: center !important;
+        transform: none !important;
+    }
+
+    .beneficios-grid-responsive img {
+        width: 100px !important;
+        height: auto !important;
+        margin: 0 auto 15px !important;
+    }
+
+    .beneficios-grid-responsive h3,
+    .beneficios-grid-responsive h4 {
+        color: #303b8c !important;
+        font-size: 21px !important;
+        text-align: center !important;
+        margin-bottom: 12px;
+    }
+
+    .beneficios-grid-responsive p {
+        width: 100% !important;
+        font-size: 16px !important;
+        line-height: 1.7 !important;
+        text-align: center !important;
+        color: #222222 !important;
+        margin: 0 auto !important;
+    }
+}
