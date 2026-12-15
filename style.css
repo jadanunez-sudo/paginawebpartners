@@ -1,0 +1,10193 @@
+/* =========================================
+   ESCUELA DE MANEJO PARTNERS
+   ARCHIVO: style.css
+========================================= */
+
+/* CONFIGURACION GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Young Serif", serif;
+    background-color: #2c2929;
+    color: #f1eded;
+    line-height: 1.5;
+}
+
+/* =========================================
+   BARRA SUPERIOR
+========================================= */
+
+.barra-superior {
+
+    width: 100%;
+    background-color: #cc95c6;
+    color: #ffffff;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+
+    padding: 10px 20px;
+    gap: 15px;
+    font-size: 15px;
+}
+
+.info {
+    font-family: "Outfit", sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.icono {
+    background-color: #ffffff;
+    color: #333333;
+    padding: 7px;
+    border-radius: 3px;
+    font-size: 18px;
+}
+
+/* ICONOS DE UBICACION Y HORARIO */
+
+.barra-superior .info .icono {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+
+    color: #ffffff;
+    font-size: 22px;
+
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ALINEACION */
+
+.barra-superior .info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+/* ICONO WHATSAPP BLANCO */
+
+.whatsapp-icono {
+    width: 20px;
+    height: 20px;
+
+    filter: brightness(0) invert(1);
+
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    padding: 0;
+}
+
+/* ALINEACION CON EL NUMERO */
+
+.whatsapp-contacto {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    text-decoration: none;
+}
+
+
+/* ===============================
+   REDES SOCIALES
+================================ */
+
+.redes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* ESTILOS GENERALES */
+
+.redes a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    background: transparent;
+    text-decoration: none;
+    border: none;
+    border-radius: 50%;
+
+    font-size: 25px;
+    transition: all 0.3s ease;
+}
+
+/* FACEBOOK */
+
+.redes .facebook {
+    color: #1877F2;
+}
+
+/* INSTAGRAM */
+
+.redes .instagram {
+    color: #E4405F;
+}
+
+/* TIKTOK */
+
+.redes .tiktok {
+    color: #000000;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.redes a:hover {
+    background: transparent;
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+
+/* =========================================
+   ENCABEZADO
+========================================= */
+
+/* ENCABEZADO PRINCIPAL */
+
+header {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+
+    background-color: #2d2929;
+}
+header .logo,
+header .logo img {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+}
+
+header .logo img {
+    display: block;
+    width: 120px;
+    height: auto;
+    padding: 0;
+    margin: 0;
+}
+
+
+/* CONTENEDOR DEL LOGO */
+
+/* ELIMINAR BORDES DEL LOGO */
+
+.logo {
+    background: transparent;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* IMAGEN DEL LOGO */
+
+.logo img {
+    width: 120px;
+    height: auto;
+    display: block;
+    margin: 0;
+     background: transparent;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+
+/* ESLOGAN DEBAJO DEL LOGO */
+
+.logo p {
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-size:15px;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 1.2;
+}
+
+/* MENU DE NAVEGACION */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 0;
+    margin: 0;
+}
+
+/* ENLACES DEL MENU */
+
+nav a {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #cc95c6;
+}
+
+
+/* =========================================
+   SECCION PRINCIPAL
+========================================= */
+
+/* CONTENEDOR PRINCIPAL */
+.principal {
+    width: 100%;
+    max-width: 2000px;
+    margin: 25px auto;
+    padding: 0;
+}
+
+/* BANNER COMPLETO */
+/* BANNER RESPONSIVE */
+
+.banner {
+    position: relative;
+
+    width: 100%;
+    max-width: 2000px;
+
+    height: auto;
+    aspect-ratio: 10 / 3;
+
+    margin: 0 auto;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+/* IMAGEN DEL BANNER */
+
+
+.banner img {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    z-index: 0;
+}
+
+/* CONTENEDOR DEL TITULO */
+
+.banner-texto {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 0 20px;
+    padding: 0;
+
+    background: transparent;
+}
+
+/* IMAGEN DEL TITULO */
+
+/* TITULO DEL BANNER ADAPTABLE */
+
+.banner .titulo-banner {
+    position: relative;
+    top: auto;
+    left: auto;
+
+    width: 40%;
+    max-width: 620px;
+    height: auto;
+
+    object-fit: contain;
+    display: block;
+
+    z-index: 2;
+}
+
+/* =========================================
+   BOTON CONTACTANOS
+========================================= */
+
+.boton-contacto:hover {
+    background-color: #cc95c6;
+    color: #ffffff;
+    border-color: #cc95c6;
+
+    transform: translateY(-3px);
+}
+/* BOTON INSCRIBETE */
+
+.boton-contacto {
+    position: relative;
+    z-index: 2;
+
+    display: inline-block;
+
+    padding: clamp(8px, 1vw, 15px)
+             clamp(16px, 2vw, 35px);
+
+    font-size: clamp(10px, 0.9vw, 14px);
+
+    background-color: #e06acd;
+    color: #000000;
+
+    text-decoration: none;
+    text-align: center;
+
+    border: 1px solid #161616;
+    border-radius: 8px;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+/* =========================================
+   SECCION DE ESTADISTICAS
+========================================= */
+
+.estadisticas {
+    max-width: 2000px;
+    margin: 20px auto;
+
+    background-color: #000000;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 20px;
+    gap: 15px;
+}
+
+.estadistica {
+    flex: 1;
+    text-align: center;
+}
+
+.estadistica h2 {
+    font-family: "Outfit", sans-serif;
+    color: #d4199c;
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.estadistica p {
+    font-family: "Outfit", sans-serif;
+    color: #d4199c;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+/* CONTADOR ANIMADO DE ALUMNOS */
+
+#contador-alumnos {
+    color: #d4199c;
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   ESCUELA DE MANEJO PARTNERS
+   SECCION: BENEFICIOS
+========================================= */
+
+/* CONTENEDOR GENERAL */
+
+.beneficios {
+    width: 100%;
+    max-width: 2000px;
+    margin: 0 auto;
+    padding: 65px 30px 75px;
+    background-color: #cc95c6;
+}
+
+/* TITULO PRINCIPAL */
+
+.beneficios-titulo {
+    text-align: center;
+    color: #111111;
+    font-family: "Young Serif", serif;
+    font-size: 60px;
+    font-weight: bold;
+    line-height: 1.4;
+    margin-bottom: 55px;
+}
+
+/* CONTENEDOR DE LAS 6 COLUMNAS */
+
+.beneficios-contenedor {
+    width: 100%;
+    display: grid;
+    background: #cc95c6;
+    grid-template-columns: repeat(3, 1fr);
+
+    column-gap: 45px;
+    row-gap: 55px;
+
+    align-items: start;
+}
+
+/* CADA BLOQUE DE BENEFICIO */
+
+.beneficio {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    background:transparent;
+    border: none;
+    outline: none;
+    box-shadow: none;
+
+    padding: 0 10px;
+}
+
+/* CONTENEDOR DE CADA IMAGEN */
+
+.beneficio-icono {
+    width: 160px;
+    height: 160px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 18px;
+
+    background: transparent;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+/* IMAGENES DE BENEFICIOS */
+
+.beneficio-icono img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    display: block;
+
+    background: transparent;
+    background-color: transparent;
+
+    border: none;
+    outline: none;
+    box-shadow: none;
+    border-radius: 0;
+
+    padding: 0;
+    margin: 0;
+}
+
+/* TITULOS DE CADA BENEFICIO */
+
+.beneficio h3 {
+    color: #303b8c;
+
+    font-family: "Young Serif", serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.4;
+    width: 100%;
+    text-align: center; 
+    margin-bottom: 15px
+}
+
+/* DESCRIPCION DE CADA BENEFICIO */
+
+.beneficio p {
+    width: 100%;
+      font-family: "Outfit", sans-serif;
+    color: #333333;
+    font-size: 20px;
+    line-height: 1.6;
+
+    text-align: justify;
+    text-align-last: left;
+
+    margin: 0 0 12px;
+}
+
+/* CORREGIR LOS PARRAFOS DE CALIDAD */
+
+.beneficio:last-child p {
+    width: 100%;
+    text-align: justify;
+    text-align-last: left;
+    margin-bottom: 12px;
+}
+
+
+
+
+/* =========================================
+   EFECTO SUAVE AL PASAR EL MOUSE
+========================================= */
+
+.beneficio-icono img {
+    transition: transform 0.3s ease;
+}
+
+.beneficio:hover .beneficio-icono img {
+    transform: scale(1.08);
+}
+
+/* =========================================
+   SECCION: TE ASESORAMOS EN
+   TARJETAS COMO IMAGENES COMPLETAS
+========================================= */
+/* REGLAS GENERALES DE LA SECCION */
+
+.asesoramiento,
+.asesoramiento * {
+    box-sizing: border-box;
+}
+
+/* CONTENEDOR PRINCIPAL DE 2000PX */
+
+.asesoramiento {
+    width: 100%;
+    max-width: 2000px;
+    margin: 0 auto;
+
+    padding: 60px 40px 70px;
+
+    background-color: #000000;
+    font-family: Arial, sans-serif;
+}
+
+/* TITULO PRINCIPAL */
+
+.asesoramiento-titulo {
+    text-align: center;
+    color: white;
+    font-family: "Young Serif", serif;
+    font-size: 60px;
+    font-weight: bold;
+    line-height: 1.4;
+    margin-bottom: 55px;
+    text-align: center;
+  
+}
+
+/* CONTENEDOR DE LAS CUATRO TARJETAS */
+
+.asesoramiento-contenedor {
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 25px;
+    align-items: stretch;
+
+    padding: 0;
+    background: transparent;
+}
+
+/* =========================================
+   RECUADROS ROSADOS
+========================================= */
+
+.asesoramiento .asesoria-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 310px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding: 30px 20px;
+
+    background-color: #cc95c6;
+
+    border: 2px solid #cc95c6;
+    border-radius: 18px;
+
+    text-align: center;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.asesoramiento .asesoria-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 12px 25px rgba(204, 149, 198, 0.3);
+}
+
+/* =========================================
+   CONTENEDOR DE LOS ICONOS
+========================================= */
+
+.asesoramiento .asesoria-icono {
+    width: 160px;
+    height: 160px;
+
+    min-width: 160px;
+    min-height: 160px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto 20px;
+
+    padding: 0;
+
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+
+    overflow: hidden;
+}
+
+/* IMAGENES DE 160PX */
+
+.asesoramiento .asesoria-icono img {
+    width: 160px;
+    height: 160px;
+
+    max-width: 100%;
+    max-height: 100%;
+
+    object-fit: contain;
+    display: block;
+
+    padding: 0;
+    margin: 0;
+
+    background: transparent;
+
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+/* =========================================
+   TITULOS DENTRO DE LAS TARJETAS
+========================================= */
+
+.asesoramiento .asesoria-card h3 {
+    color: #303b8c;
+
+    font-family: "Young Serif", serif;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.4;
+    width: 100%;
+    text-align: center; 
+    margin-bottom: 15px
+}
+
+
+/* =========================================
+   DESCRIPCIONES DENTRO DE LAS TARJETAS
+========================================= */
+
+.asesoramiento .asesoria-card p {
+     width: 100%;
+      font-family: "Outfit", sans-serif;
+    color: #333333;
+    font-size: 20px;
+    line-height: 1.6;
+
+    text-align: justify;
+    text-align-last: left;
+
+    margin: 0 0 12px;
+}
+/* TARJETA PAPELETAS CLICABLE */
+
+.enlace-papeletas {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.enlace-papeletas .asesoria-card {
+    height: 100%;
+}
+
+.enlace-papeletas:hover .asesoria-card {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(204,149,198,0.3);
+}
+/* =========================================
+   ESCUELA DE MANEJO PARTNERS
+   SECCION: FOOTER
+========================================= */
+
+/* CONTENEDOR GENERAL */
+
+.footer {
+    width: 100%;
+    max-width: 2000px;
+    margin: 0 auto;
+
+    padding: 50px 0 0;
+
+    background-color: #cc95c6;
+    box-sizing: border-box;
+}
+
+/* TRES COLUMNAS */
+
+.footer-contenedor {
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 60px;
+
+    align-items: start;
+}
+
+/* LOGO */
+
+.footer-logo {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.footer-imagen {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* SERVICIOS */
+
+.footer-servicios {
+    width: 100%;
+    text-align: left;
+}
+
+/* CONTACTO */
+
+.footer-contacto {
+    width: 100%;
+    text-align: left;
+}
+
+
+/* TITULO SERVICIOS */
+
+.footer-servicios h3 {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: #111111;
+
+    margin-bottom: 15px;
+}
+
+/* LISTA DE SERVICIOS */
+
+.footer-servicios ul {
+    list-style-type: disc;
+    padding-left: 22px;
+    margin: 0;
+}
+
+.footer-servicios li {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #222222;
+
+    line-height: 1.8;
+    padding-left: 5px;
+}
+
+/* ====================================
+   FOOTER - CONTACTOS ALINEADOS
+==================================== */
+
+/* COLUMNA CONTACTANOS */
+
+.footer-contacto {
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* TITULO */
+
+.footer-contacto h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    color: #111111;
+    margin-bottom: 20px;
+}
+
+/* ICONOS AL LADO DEL TEXTO */
+
+.footer-contacto .footer-info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 12px;
+    margin-bottom: 18px;
+    width: 100%;
+}
+
+/* TAMAÑO DE ICONOS */
+
+.footer-contacto .footer-info i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 24px;
+    min-width: 24px;
+
+    font-size: 21px;
+    color: #555555;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* WHATSAPP VERDE */
+
+.footer-contacto .footer-info .bi-whatsapp {
+    color: #25D366;
+}
+
+/* TEXTOS Y NUMEROS EN ARIAL */
+
+.footer-contacto .footer-info p,
+.footer-contacto .footer-info a {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: normal;
+    font-style: normal;
+
+    color: #222222;
+    line-height: 1.5;
+    text-align: left;
+
+    margin: 0;
+    padding: 0;
+}
+
+/* QUITAR SUBRAYADO DEL NUMERO */
+
+.footer-contacto .footer-info a {
+    text-decoration: none;
+}
+
+/* EFECTO WHATSAPP */
+
+.footer-contacto .footer-info a:hover {
+    color: #25D366;
+}
+
+
+
+
+
+.footer-logo img {
+    width: 260px;
+    height: auto;
+    display: block;
+}
+
+.footer-servicios h3,
+.footer-contacto h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #000;
+}
+
+.footer-servicios ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.footer-servicios ul li {
+    margin-bottom: 10px;
+    color: #000;
+    font-size: 14px;
+}
+
+.footer-contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.contacto-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: #000;
+}
+
+.contacto-item a,
+.contacto-item span {
+    color: #000;
+    text-decoration: none;
+}
+
+.contacto-item i {
+    font-size: 22px;
+    color: #5a4263;
+    min-width: 24px;
+}
+
+.contacto-item .fa-whatsapp {
+    color: #00c853;
+}
+
+/* SIGUENOS */
+.footer-redes {
+    margin-top: 18px;
+    width: 100%;
+}
+
+.footer-redes h4 {
+    margin: 0 0 12px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+}
+
+.footer-redes-iconos {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.footer-redes-iconos a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    border-radius: 50%;
+    background: transparent;
+    transition: transform 0.2s ease;
+}
+
+.footer-redes-iconos a:hover {
+    transform: scale(1.1);
+}
+
+.footer-redes-iconos i {
+    font-size: 30px;
+}
+
+.footer-redes-iconos .fa-facebook-f {
+    color: #1877f2;
+}
+
+.footer-redes-iconos .fa-instagram {
+    color: #e4405f;
+}
+
+.footer-redes-iconos .fa-tiktok {
+    color: #000;
+}
+
+
+
+/* =========================================
+   COPYRIGHT INDEPENDIENTE - PARTNERS
+========================================= */
+
+/* BARRA NEGRA DE 2000PX */
+
+.footer-copyright {
+    width: 100% !important;
+    max-width: 2000px !important;
+    min-height: 85px;
+
+    margin: 0 auto !important;
+    padding: 15px 30px !important;
+
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) max-content !important;
+    align-items: center !important;
+    column-gap: 25px !important;
+
+    background-color: #000000 !important;
+    box-sizing: border-box !important;
+}
+
+/* TEXTO ROSADO - LADO IZQUIERDO */
+
+.footer-copyright .copyright-texto {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+
+    font-family: Arial, sans-serif !important;
+    font-size: 13px !important;
+    font-weight: bold !important;
+    color: #cc95c6 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    line-height: 1.5 !important;
+    text-align: left !important;
+
+    white-space: nowrap;
+    min-width: 0;
+}
+
+/* METODOS DE PAGO - LADO DERECHO */
+
+.footer-copyright .footer-pagos {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    flex-wrap: nowrap !important;
+
+    gap: 6px !important;
+
+    width: max-content !important;
+    height: auto !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+}
+
+/* 14 LOGOS - TAMAÑO EXACTO 35X25 */
+
+.footer-copyright .footer-pagos img {
+    display: block !important;
+
+    width: 35px !important;
+    height: 25px !important;
+
+    min-width: 35px !important;
+    max-width: 35px !important;
+    min-height: 25px !important;
+    max-height: 25px !important;
+
+    flex: 0 0 35px !important;
+
+    object-fit: contain !important;
+
+    position: static !important;
+    transform: none !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* LA BARRA NEGRA TERMINA LA PAGINA */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-copyright {
+    flex-shrink: 0;
+}
+
+/* PANTALLAS PEQUEÑAS */
+
+@media (max-width: 850px) {
+
+    .footer-copyright {
+        grid-template-columns: minmax(0, 1fr) !important;
+        row-gap: 15px !important;
+    }
+
+    .footer-copyright .copyright-texto {
+        grid-column: 1 !important;
+        grid-row: 1 !important;
+        white-space: normal;
+        text-align: center !important;
+    }
+
+    .footer-copyright .footer-pagos {
+        grid-column: 1 !important;
+        grid-row: 2 !important;
+
+        width: 100% !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+    }
+}
+
+
+/* =========================================
+   SIMULACROS DENTRO DE LAS TARJETAS
+========================================= */
+
+/* Cuatro tarjetas en una fila */
+.asesoramiento-contenedor {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* Enlace de simulacros */
+.enlace-simulacros {
+    display: block;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Mantener el estilo rosado */
+.enlace-simulacros .asesoria-card {
+    height: 100%;
+    min-height: 310px;
+    background-color: #cc95c6;
+    border: 2px solid #cc95c6;
+    border-radius: 18px;
+}
+
+/* Ícono */
+.enlace-simulacros .icono-simulacro {
+    font-size: 75px;
+    color: #303b8c;
+}
+
+/* Título */
+.enlace-simulacros .asesoria-card h3 {
+    color: #303b8c;
+    font-size: 26px;
+}
+
+/* Descripción */
+.enlace-simulacros .asesoria-card p {
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* Texto para ingresar */
+.simulacro-accion {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 15px;
+    font-family: "Outfit", sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    color: #303b8c;
+}
+
+/* Efecto al pasar el mouse */
+.enlace-simulacros:hover .asesoria-card {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(204,149,198,0.3);
+}
+
+/* Tablets */
+@media (max-width: 1000px) {
+    .asesoramiento-contenedor {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    .asesoramiento-contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    .enlace-simulacros .asesoria-card {
+        min-height: 280px;
+    }
+}
+
+
+/* PAGINA NOSOTROS*/
+
+/* =========================================
+   ESCUELA DE MANEJO PARTNERS
+   PAGINA: NOSOTROS
+========================================= */
+
+
+/* PESTAÑA ACTIVA */
+
+nav a.menu-activo {
+    color: #e06acd;
+}
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.pagina-nosotros {
+    width: 100%;
+    max-width: 2000px;
+
+    margin: 25px auto 0;
+    padding: 0;
+
+    overflow: hidden;
+
+    font-family: "Outfit", sans-serif;
+}
+
+.pagina-nosotros h1,
+.pagina-nosotros h2,
+.pagina-nosotros h3 {
+    font-family: "Young Serif", serif;
+}
+
+
+/* =========================================
+   PRESENTACION PRINCIPAL
+========================================= */
+
+.nosotros-hero {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 52% 48%;
+
+    min-height: 550px;
+
+    background-color: #171515;
+}
+
+
+/* CONTENEDOR DEL TEXTO */
+
+.nosotros-hero-texto {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 60px 8%;
+}
+
+
+/* TEXTO SUPERIOR FUCSIA */
+
+.nosotros-etiqueta {
+    font-family: "Outfit", sans-serif;
+
+    color: #e06acd;
+
+    font-size: clamp(12px, 1.1vw, 18px);
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 20px;
+}
+
+
+/* TITULO PRINCIPAL */
+
+.nosotros-hero-texto h1 {
+    color: #ffffff;
+
+    font-size: clamp(28px, 3.2vw, 55px);
+    line-height: 1.35;
+
+    margin-bottom: 18px;
+}
+
+
+/* SEGUNDA LINEA FUCSIA */
+
+.nosotros-hero-texto h1 span {
+    display: block;
+
+    color: #e06acd;
+
+    margin-top: 12px;
+}
+
+
+/* DESCRIPCION PRINCIPAL */
+
+.nosotros-hero-texto p {
+    color: #ffffff;
+
+    font-size: clamp(16px, 1.4vw, 22px);
+    line-height: 1.6;
+
+    margin-bottom: 22px;
+}
+
+
+/* BOTON DE SERVICIOS */
+
+.nosotros-boton-servicios {
+    display: block;
+
+    width: 100%;
+
+    padding: 16px 20px;
+
+    background-color: #e06acd;
+    color: #111111;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    text-align: center;
+    text-decoration: none;
+
+    border-radius: 6px;
+
+    transition: all 0.3s ease;
+}
+
+.nosotros-boton-servicios:hover {
+    background-color: #cc95c6;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   FOTOGRAFIA DERECHA
+========================================= */
+
+.nosotros-hero-imagen {
+    position: relative;
+
+    width: 100%;
+    min-height: 550px;
+
+    overflow: hidden;
+}
+
+.nosotros-hero-imagen img {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+}
+
+
+/* =========================================
+   QUIENES SOMOS
+========================================= */
+
+.nosotros-quienes {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 32% 1fr;
+
+    align-items: center;
+
+    gap: 35px;
+
+    padding: 35px 4%;
+
+    background-color: #f4e1f0;
+}
+
+
+/* RECUADRO DEL LOGOTIPO */
+
+.nosotros-marca {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 220px;
+
+    padding: 25px;
+
+    background-color: #2c2929;
+
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+
+/* LOGOTIPO */
+
+.nosotros-marca img {
+    width: 110px;
+    max-width: 100%;
+
+    height: auto;
+
+    display: block;
+
+    object-fit: contain;
+
+    margin-bottom: 12px;
+}
+
+
+/* TITULO DE LA MARCA */
+
+.nosotros-marca h2 {
+    color: #ffffff;
+
+    font-size: 25px;
+
+    margin-bottom: 8px;
+}
+
+.nosotros-marca p {
+    color: #ffffff;
+
+    font-size: 16px;
+
+    font-weight: bold;
+    font-style: italic;
+}
+
+
+/* TITULO QUIENES SOMOS */
+
+.nosotros-quienes-texto h2 {
+    color: #2c2929;
+
+    font-size: clamp(25px, 2.8vw, 42px);
+
+    margin-bottom: 15px;
+}
+
+
+/* DESCRIPCION QUIENES SOMOS */
+
+.nosotros-quienes-texto p {
+    color: #333333;
+
+    font-size: clamp(16px, 1.4vw, 21px);
+
+    line-height: 1.65;
+
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   MISION Y VISION
+========================================= */
+
+.nosotros-mision-vision {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 40px;
+
+    padding: 40px 5%;
+
+    background-color: #2c2929;
+}
+
+
+/* CADA BLOQUE */
+
+.nosotros-proposito {
+    display: flex;
+
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+
+/* ICONOS */
+
+.nosotros-proposito i {
+    color: #e06acd;
+
+    font-size: 48px;
+
+    margin-bottom: 15px;
+
+    transition: transform 0.3s ease;
+}
+
+.nosotros-proposito:hover i {
+    transform: scale(1.12);
+}
+
+
+/* TITULOS */
+
+.nosotros-proposito h2 {
+    color: #e06acd;
+
+    font-size: clamp(23px, 2.5vw, 35px);
+
+    margin-bottom: 15px;
+}
+
+
+/* DESCRIPCION */
+
+.nosotros-proposito p {
+    color: #ffffff;
+
+    font-size: clamp(16px, 1.3vw, 20px);
+
+    line-height: 1.6;
+
+    max-width: 550px;
+}
+
+
+/* =========================================
+   NUESTROS VALORES
+========================================= */
+
+.nosotros-valores {
+    width: 100%;
+
+    padding: 35px 4%;
+
+    background-color: #171515;
+
+    text-align: center;
+}
+
+
+/* TITULO PRINCIPAL */
+
+.nosotros-valores h2 {
+    color: #ffffff;
+
+    font-size: clamp(25px, 3vw, 40px);
+
+    margin-bottom: 30px;
+}
+
+
+/* CUATRO COLUMNAS */
+
+.nosotros-valores-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+    align-items: center;
+}
+
+
+/* CADA VALOR */
+
+.nosotros-valor {
+    text-align: center;
+
+    padding: 10px;
+}
+
+
+/* ICONOS FUCSIAS */
+
+.nosotros-valor i {
+    display: block;
+
+    color: #e06acd;
+
+    font-size: 45px;
+
+    margin-bottom: 12px;
+
+    transition: transform 0.3s ease;
+}
+
+.nosotros-valor:hover i {
+    transform: scale(1.2);
+}
+
+
+/* NOMBRE DEL VALOR */
+
+.nosotros-valor h3 {
+    font-family: "Outfit", sans-serif;
+
+    color: #ffffff;
+
+    font-size: clamp(16px, 1.5vw, 22px);
+
+    font-weight: 500;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   POR QUE ELEGIR PARTNERS
+========================================= */
+
+.nosotros-ventajas {
+    width: 100%;
+
+    padding: 40px 4%;
+
+    background-color: #cc95c6;
+
+    text-align: center;
+}
+
+
+/* TITULO PRINCIPAL */
+
+.nosotros-ventajas h2 {
+    color: #111111;
+
+    font-size: clamp(25px, 3vw, 40px);
+
+    margin-bottom: 30px;
+}
+
+
+/* TRES COLUMNAS Y DOS FILAS */
+
+.nosotros-ventajas-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    column-gap: 30px;
+    row-gap: 35px;
+}
+
+
+/* CADA VENTAJA */
+
+.nosotros-ventaja {
+    display: flex;
+
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 10px;
+}
+
+
+/* ICONOS AZULES */
+
+.nosotros-ventaja i {
+    color: #303b8c;
+
+    font-size: 42px;
+
+    margin-bottom: 15px;
+
+    transition: transform 0.3s ease;
+}
+
+.nosotros-ventaja:hover i {
+    transform: scale(1.15);
+}
+
+
+/* NOMBRES DE LAS VENTAJAS */
+
+.nosotros-ventaja h3 {
+    font-family: "Outfit", sans-serif;
+
+    color: #303b8c;
+
+    font-size: clamp(16px, 1.5vw, 22px);
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   TU CAMINO COMIENZA AQUI
+========================================= */
+
+.nosotros-contacto {
+    width: 100%;
+
+    padding: 45px 20px;
+
+    background-color: #171515;
+
+    text-align: center;
+}
+
+
+/* TITULO FUCSIA */
+
+.nosotros-contacto h2 {
+    color: #e06acd;
+
+    font-size: clamp(25px, 3vw, 40px);
+
+    margin-bottom: 12px;
+}
+
+
+/* DESCRIPCION */
+
+.nosotros-contacto p {
+    color: #ffffff;
+
+    font-size: 19px;
+
+    margin-bottom: 22px;
+}
+
+
+/* =========================================
+   BOTON VERDE DE WHATSAPP
+========================================= */
+
+.nosotros-whatsapp {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 14px 28px;
+
+    background-color: #128c3e;
+
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.nosotros-whatsapp i {
+    font-size: 24px;
+}
+
+.nosotros-whatsapp:hover {
+    background-color: #08752e;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 20px
+                rgba(18, 140, 62, 0.3);
+}
+
+
+/* =========================================
+   METODOS DE PAGO DEL FOOTER
+========================================= */
+
+body:has(.pagina-nosotros) .footer-pagos img {
+    width: 35px !important;
+    height: 25px !important;
+
+    min-width: 35px !important;
+    max-width: 35px !important;
+
+    min-height: 25px !important;
+    max-height: 25px !important;
+
+    object-fit: contain !important;
+
+    flex: 0 0 35px !important;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .nosotros-hero {
+        min-height: 420px;
+    }
+
+    .nosotros-hero-imagen {
+        min-height: 420px;
+    }
+
+    .nosotros-hero-texto {
+        padding: 35px 25px;
+    }
+
+    .nosotros-quienes {
+        grid-template-columns: 35% 1fr;
+
+        gap: 25px;
+    }
+
+    .nosotros-marca {
+        min-height: 180px;
+    }
+
+    .nosotros-valores-grid {
+        gap: 15px;
+    }
+
+    .nosotros-ventajas-grid {
+        gap: 25px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 600px) {
+
+    .pagina-nosotros {
+        margin-top: 15px;
+    }
+
+    /* PRESENTACION PRINCIPAL */
+
+    .nosotros-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .nosotros-hero-texto {
+        padding: 40px 25px;
+    }
+
+    .nosotros-hero-texto h1 {
+        font-size: 32px;
+    }
+
+    .nosotros-hero-imagen {
+        min-height: 350px;
+    }
+
+    /* QUIENES SOMOS */
+
+    .nosotros-quienes {
+        grid-template-columns: 1fr;
+
+        padding: 30px 20px;
+    }
+
+    .nosotros-marca {
+        min-height: 180px;
+    }
+
+    .nosotros-quienes-texto {
+        text-align: center;
+    }
+
+    /* MISION Y VISION */
+
+    .nosotros-mision-vision {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+        padding: 35px 20px;
+    }
+
+    /* VALORES */
+
+    .nosotros-valores-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* VENTAJAS */
+
+    .nosotros-ventajas-grid {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 20px;
+    }
+
+    .nosotros-valor i,
+    .nosotros-ventaja i {
+        font-size: 35px;
+    }
+
+    /* CONTACTO */
+
+    .nosotros-contacto p {
+        font-size: 16px;
+    }
+
+    .nosotros-whatsapp {
+        font-size: 14px;
+
+        padding: 12px 22px;
+    }
+
+}
+
+
+/* REDUCIR ANIMACIONES SI EL USUARIO LO PREFIERE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pagina-nosotros * {
+        transition: none !important;
+    }
+
+}
+
+
+/* =========================================
+   ESCUELA DE MANEJO PARTNERS
+   PAGINA: CONTACTO
+========================================= */
+
+
+/* PESTAÑA ACTIVA */
+
+nav a.menu-activo {
+    color: #e06acd;
+}
+
+
+/* CONTENEDOR GENERAL */
+
+.pagina-contacto {
+    width: 100%;
+    max-width: 2000px;
+
+    margin: 25px auto 0;
+
+    overflow: hidden;
+
+    font-family: "Outfit", sans-serif;
+}
+
+.pagina-contacto h1,
+.pagina-contacto h2,
+.pagina-contacto h3 {
+    font-family: "Young Serif", serif;
+}
+
+
+/* =========================================
+   PORTADA DE CONTACTO
+========================================= */
+
+.contacto-portada {
+    width: 100%;
+
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 50px 20px;
+
+    background-color: #171515;
+
+    text-align: center;
+}
+
+
+/* TEXTO SUPERIOR */
+
+.contacto-portada span {
+    color: #e06acd;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+
+/* TITULO PRINCIPAL */
+
+.contacto-portada h1 {
+    color: #ffffff;
+
+    font-size: clamp(35px, 5vw, 75px);
+
+    margin-bottom: 15px;
+}
+
+
+/* SUBTITULO */
+
+.contacto-portada p {
+    color: #e06acd;
+
+    font-size: clamp(18px, 2vw, 27px);
+}
+
+
+/* =========================================
+   INFORMACION DE CONTACTO
+========================================= */
+
+.contacto-informacion {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+    padding: 45px 5%;
+
+    background-color: #cc95c6;
+}
+
+
+/* CADA BLOQUE */
+
+.contacto-dato {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 15px;
+}
+
+
+/* ICONOS */
+
+.contacto-dato i {
+    color: #303b8c;
+
+    font-size: 50px;
+
+    margin-bottom: 15px;
+
+    transition: transform 0.3s ease;
+}
+
+.contacto-dato:hover i {
+    transform: scale(1.12);
+}
+
+
+/* TITULOS */
+
+.contacto-dato h2 {
+    color: #303b8c;
+
+    font-size: clamp(22px, 2.5vw, 32px);
+
+    margin-bottom: 12px;
+}
+
+
+/* DESCRIPCIONES */
+
+.contacto-dato p,
+.contacto-dato a {
+    color: #222222;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    text-decoration: none;
+}
+
+.contacto-dato a {
+    font-weight: 700;
+}
+
+.contacto-dato a:hover {
+    color: #303b8c;
+
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   CONTENEDOR DEL FORMULARIO
+========================================= */
+
+.contacto-contenedor {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 70px;
+
+    align-items: start;
+
+    padding: 70px 6%;
+
+    background-color: #171515;
+}
+
+
+/* =========================================
+   COLUMNA IZQUIERDA
+========================================= */
+
+.contacto-detalles {
+    width: 100%;
+
+    padding: 20px 0;
+}
+
+
+/* ETIQUETA SUPERIOR */
+
+.contacto-etiqueta {
+    display: block;
+
+    color: #e06acd;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+
+/* TITULO HABLEMOS */
+
+.contacto-detalles h2 {
+    color: #e06acd;
+
+    font-size: clamp(35px, 4vw, 60px);
+
+    margin-bottom: 20px;
+}
+
+
+/* TEXTO INTRODUCTORIO */
+
+.contacto-introduccion {
+    color: #ffffff;
+
+    font-size: 20px;
+
+    line-height: 1.7;
+
+    padding-bottom: 25px;
+
+    margin-bottom: 25px;
+
+    border-bottom: 1px solid #51424e;
+}
+
+
+/* =========================================
+   DETALLES DE ATENCION
+========================================= */
+
+.contacto-detalle {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 20px 0;
+}
+
+
+/* ICONOS */
+
+.contacto-detalle > i {
+    flex-shrink: 0;
+
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: #2c2929;
+
+    color: #e06acd;
+
+    font-size: 32px;
+
+    border-radius: 12px;
+}
+
+
+/* TITULOS */
+
+.contacto-detalle h3 {
+    color: #ffffff;
+
+    font-size: 22px;
+
+    margin-bottom: 5px;
+}
+
+
+/* TEXTOS */
+
+.contacto-detalle p {
+    color: #d7d1d1;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   REDES SOCIALES DE CONTACTO
+========================================= */
+
+.contacto-redes {
+    margin-top: 30px;
+}
+
+.contacto-redes h3 {
+    color: #ffffff;
+
+    font-size: 22px;
+
+    margin-bottom: 20px;
+}
+
+.contacto-redes-iconos {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+}
+
+
+/* ESTILOS GENERALES */
+
+.contacto-redes-iconos a {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: #2c2929;
+
+    border-radius: 50%;
+
+    font-size: 29px;
+
+    text-decoration: none;
+
+    transition: transform 0.3s ease;
+}
+
+.contacto-redes-iconos a:hover {
+    transform: translateY(-5px);
+}
+
+
+/* FACEBOOK */
+
+.contacto-facebook {
+    color: #1877f2;
+}
+
+
+/* INSTAGRAM */
+
+.contacto-instagram {
+    color: #e4405f;
+}
+
+
+/* TIKTOK */
+
+.contacto-tiktok {
+    color: #ffffff;
+}
+
+
+/* =========================================
+   FORMULARIO DE CONTACTO
+========================================= */
+
+.contacto-formulario {
+    width: 100%;
+
+    padding: 40px;
+
+    background-color: #f4e1f0;
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px
+                rgba(0, 0, 0, 0.25);
+}
+
+
+/* TITULO DEL FORMULARIO */
+
+.contacto-formulario h2 {
+    color: #303b8c;
+
+    font-size: clamp(25px, 2.5vw, 38px);
+
+    margin-bottom: 15px;
+}
+
+
+/* DESCRIPCION */
+
+.contacto-form-descripcion {
+    color: #333333;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+/* FORMULARIO VERTICAL */
+
+#form-contacto {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+
+/* =========================================
+   ETIQUETAS
+========================================= */
+
+#form-contacto label {
+    display: block;
+
+    color: #222222;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   CAMPOS DEL FORMULARIO
+========================================= */
+
+#form-contacto input,
+#form-contacto select,
+#form-contacto textarea {
+    display: block;
+
+    width: 100%;
+
+    padding: 15px;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 16px;
+
+    background-color: #ffffff;
+
+    color: #222222;
+
+    border: 1px solid #c4a5c0;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* CAMPOS SELECCIONADOS */
+
+#form-contacto input:focus,
+#form-contacto select:focus,
+#form-contacto textarea:focus {
+    border-color: #d4199c;
+
+    box-shadow: 0 0 0 3px
+                rgba(212, 25, 156, 0.12);
+}
+
+
+/* AREA DE MENSAJE */
+
+#form-contacto textarea {
+    min-height: 130px;
+
+    resize: vertical;
+}
+
+
+/* AVISO DE PRIVACIDAD */
+
+.contacto-aviso {
+    color: #555555;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+/* MENSAJE DE ERROR */
+
+.contacto-error {
+    color: #a31515;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   BOTON ENVIAR POR WHATSAPP
+========================================= */
+
+.contacto-enviar {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 17px 15px;
+
+    margin-top: 10px;
+
+    background-color: #128c3e;
+
+    color: #ffffff;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.contacto-enviar i {
+    font-size: 24px;
+}
+
+.contacto-enviar:hover {
+    background-color: #08752e;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 15px
+                rgba(18, 140, 62, 0.25);
+}
+
+
+/* =========================================
+   UBICACION Y GOOGLE MAPS
+========================================= */
+
+.contacto-ubicacion {
+    width: 100%;
+
+    padding: 55px 5%;
+
+    background-color: #cc95c6;
+
+    text-align: center;
+}
+
+
+/* TITULO */
+
+.contacto-ubicacion h2 {
+    color: #303b8c;
+
+    font-size: clamp(30px, 4vw, 50px);
+
+    margin-bottom: 15px;
+}
+
+
+/* DESCRIPCION */
+
+.contacto-ubicacion p {
+    color: #222222;
+
+    font-size: 20px;
+
+    margin-bottom: 30px;
+}
+
+
+/* CONTENEDOR DEL MAPA */
+
+.contacto-mapa {
+    width: 100%;
+
+    max-width: 1600px;
+
+    height: 450px;
+
+    margin: 0 auto;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px
+                rgba(0, 0, 0, 0.2);
+}
+
+.contacto-mapa iframe {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    border: none;
+}
+
+
+/* =========================================
+   BOTON COMO LLEGAR
+========================================= */
+
+.contacto-como-llegar {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 15px 30px;
+
+    margin-top: 30px;
+
+    background-color: #303b8c;
+
+    color: #ffffff;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.contacto-como-llegar:hover {
+    background-color: #20296b;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   INVITACION FINAL
+========================================= */
+
+.contacto-invitacion {
+    width: 100%;
+
+    padding: 55px 20px;
+
+    background-color: #171515;
+
+    text-align: center;
+}
+
+
+/* TITULO */
+
+.contacto-invitacion h2 {
+    color: #e06acd;
+
+    font-size: clamp(27px, 3vw, 45px);
+
+    margin-bottom: 15px;
+}
+
+
+/* DESCRIPCION */
+
+.contacto-invitacion p {
+    color: #ffffff;
+
+    font-size: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   WHATSAPP DIRECTO
+========================================= */
+
+.contacto-whatsapp {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 15px 30px;
+
+    background-color: #128c3e;
+
+    color: #ffffff;
+
+    border-radius: 50px;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.contacto-whatsapp i {
+    font-size: 25px;
+}
+
+.contacto-whatsapp:hover {
+    background-color: #08752e;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   METODOS DE PAGO DEL FOOTER
+========================================= */
+
+body:has(.pagina-contacto) .footer-pagos img {
+    width: 35px !important;
+    height: 25px !important;
+
+    min-width: 35px !important;
+    max-width: 35px !important;
+
+    min-height: 25px !important;
+    max-height: 25px !important;
+
+    object-fit: contain !important;
+
+    flex: 0 0 35px !important;
+}
+
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+.pagina-contacto a:focus-visible,
+.pagina-contacto button:focus-visible {
+    outline: 3px solid #d4199c;
+
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .contacto-contenedor {
+        gap: 35px;
+
+        padding: 45px 4%;
+    }
+
+    .contacto-formulario {
+        padding: 30px;
+    }
+
+    .contacto-informacion {
+        gap: 15px;
+
+        padding: 35px 3%;
+    }
+
+    .contacto-dato p,
+    .contacto-dato a {
+        font-size: 16px;
+    }
+
+    .contacto-detalle h3 {
+        font-size: 19px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 700px) {
+
+    .pagina-contacto {
+        margin-top: 15px;
+    }
+
+    /* PORTADA */
+
+    .contacto-portada {
+        min-height: 230px;
+
+        padding: 35px 20px;
+    }
+
+    .contacto-portada span {
+        font-size: 12px;
+
+        letter-spacing: 2px;
+    }
+
+    .contacto-portada h1 {
+        font-size: 38px;
+    }
+
+    /* INFORMACION */
+
+    .contacto-informacion {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+
+        padding: 35px 20px;
+    }
+
+    .contacto-dato i {
+        font-size: 40px;
+    }
+
+    /* FORMULARIO */
+
+    .contacto-contenedor {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+        padding: 35px 20px;
+    }
+
+    .contacto-formulario {
+        padding: 25px 20px;
+    }
+
+    .contacto-introduccion {
+        font-size: 17px;
+    }
+
+    .contacto-detalle {
+        gap: 15px;
+    }
+
+    .contacto-detalle > i {
+        width: 50px;
+        height: 50px;
+
+        font-size: 25px;
+    }
+
+    .contacto-detalle p {
+        font-size: 15px;
+    }
+
+    /* MAPA */
+
+    .contacto-ubicacion {
+        padding: 35px 20px;
+    }
+
+    .contacto-mapa {
+        height: 320px;
+    }
+
+    .contacto-ubicacion p {
+        font-size: 17px;
+    }
+
+    /* BOTONES */
+
+    .contacto-enviar {
+        font-size: 14px;
+    }
+
+    .contacto-whatsapp {
+        font-size: 15px;
+
+        padding: 12px 22px;
+    }
+
+    .contacto-invitacion p {
+        font-size: 17px;
+    }
+
+}
+
+
+/* =========================================
+   REDUCIR ANIMACIONES
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pagina-contacto * {
+        transition: none !important;
+    }
+
+}
+
+/* =========================================
+   ESCUELA DE MANEJO PARTNERS
+   PAGINA: TESTIMONIOS
+========================================= */
+
+
+/* PESTAÑA ACTIVA */
+
+nav a.menu-activo {
+    color: #e06acd;
+}
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.pagina-testimonios {
+    width: 100%;
+    max-width: 2000px;
+
+    margin: 25px auto 0;
+
+    overflow: hidden;
+
+    font-family: "Outfit", sans-serif;
+}
+
+.pagina-testimonios h1,
+.pagina-testimonios h2,
+.pagina-testimonios h3 {
+    font-family: "Young Serif", serif;
+}
+
+
+/* =========================================
+   PORTADA PRINCIPAL
+========================================= */
+
+.testimonios-portada {
+    width: 100%;
+
+    min-height: 380px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 60px 25px;
+
+    background-color: #171515;
+
+    text-align: center;
+}
+
+
+/* ETIQUETA SUPERIOR */
+
+.testimonios-etiqueta {
+    color: #e06acd;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+}
+
+
+/* TITULO PRINCIPAL */
+
+.testimonios-portada h1 {
+    color: #ffffff;
+
+    font-size: clamp(32px, 4vw, 65px);
+
+    line-height: 1.3;
+
+    margin-bottom: 20px;
+}
+
+
+/* SEGUNDA LINEA */
+
+.testimonios-portada h1 span {
+    display: block;
+
+    color: #e06acd;
+}
+
+
+/* DESCRIPCION */
+
+.testimonios-portada p {
+    color: #ffffff;
+
+    font-size: clamp(17px, 1.5vw, 23px);
+
+    line-height: 1.6;
+
+    max-width: 800px;
+
+    margin-bottom: 25px;
+}
+
+
+/* BOTON VER TESTIMONIOS */
+
+.testimonios-boton-portada {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 15px 30px;
+
+    background-color: #e06acd;
+
+    color: #111111;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    border-radius: 7px;
+
+    transition: all 0.3s ease;
+}
+
+.testimonios-boton-portada i {
+    font-size: 22px;
+}
+
+.testimonios-boton-portada:hover {
+    background-color: #cc95c6;
+
+    transform: translateY(-4px);
+}
+
+
+/* =========================================
+   GALERIA DE TESTIMONIOS
+========================================= */
+
+.testimonios-galeria {
+    width: 100%;
+
+    padding: 60px 5%;
+
+    background-color: #cc95c6;
+
+    scroll-margin-top: 20px;
+}
+
+
+/* TITULO */
+
+.testimonios-galeria h2 {
+    color: #222222;
+
+    text-align: center;
+
+    font-size: clamp(28px, 3.5vw, 50px);
+
+    margin-bottom: 15px;
+}
+
+
+/* SUBTITULO */
+
+.testimonios-subtitulo {
+    color: #333333;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    margin-bottom: 40px;
+}
+
+
+/* =========================================
+   DISTRIBUCION DE LOS VIDEOS
+========================================= */
+
+.testimonios-grid {
+    width: 100%;
+
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+}
+
+
+/* =========================================
+   TARJETAS DE TESTIMONIOS
+========================================= */
+
+.testimonio-card {
+    width: 100%;
+
+    min-width: 0;
+
+    background-color: #171515;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 6px 20px
+                rgba(0, 0, 0, 0.18);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.testimonio-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 30px
+                rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================================
+   REPRODUCTOR DE VIDEO
+========================================= */
+
+.testimonio-video {
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 9 / 14;
+
+    max-height: 480px;
+
+    background-color: #000000;
+
+    overflow: hidden;
+}
+
+
+/* VIDEO COMPLETO */
+
+.testimonio-video video {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    background-color: #000000;
+}
+
+
+/* =========================================
+   INFORMACION DEBAJO DEL VIDEO
+========================================= */
+
+.testimonio-descripcion {
+    padding: 22px;
+
+    border-top: 3px solid #e06acd;
+}
+
+
+/* ETIQUETA */
+
+.testimonio-descripcion span {
+    display: block;
+
+    color: #e06acd;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 10px;
+}
+
+.testimonio-descripcion span i {
+    margin-right: 5px;
+}
+
+
+/* TITULO DEL TESTIMONIO */
+
+.testimonio-descripcion h3 {
+    color: #ffffff;
+
+    font-size: 24px;
+}
+
+
+/* =========================================
+   SECCION TIKTOK
+========================================= */
+
+.testimonios-tiktok {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 30% 1fr;
+
+    align-items: center;
+
+    gap: 50px;
+
+    padding: 70px 8%;
+
+    background-color: #101010;
+}
+
+
+/* LOGO GRANDE DE TIKTOK */
+
+.testimonios-tiktok-logo {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 250px;
+
+    text-align: center;
+}
+
+.testimonios-tiktok-logo i {
+    color: #ffffff;
+
+    font-size: clamp(100px, 15vw, 220px);
+
+    text-shadow:
+        -6px -3px 0 #25f4ee,
+         6px  4px 0 #fe2c55;
+}
+
+
+/* ETIQUETA */
+
+.testimonios-tiktok-etiqueta {
+    display: block;
+
+    color: #e06acd;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+
+/* TITULO */
+
+.testimonios-tiktok-texto h2 {
+    color: #ffffff;
+
+    font-size: clamp(28px, 3vw, 48px);
+
+    margin-bottom: 15px;
+}
+
+
+/* USUARIO DE TIKTOK */
+
+.testimonios-tiktok-texto h3 {
+    font-family: "Outfit", sans-serif;
+
+    color: #e06acd;
+
+    font-size: 26px;
+
+    margin-bottom: 20px;
+}
+
+
+/* DESCRIPCIONES */
+
+.testimonios-tiktok-texto p {
+    color: #ffffff;
+
+    font-size: 20px;
+
+    line-height: 1.7;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   BOTON TIKTOK
+========================================= */
+
+.testimonios-boton-tiktok {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    padding: 17px 25px;
+
+    margin-top: 15px;
+
+    background-color: #fe2c55;
+
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    transition: all 0.3s ease;
+}
+
+.testimonios-boton-tiktok i {
+    font-size: 22px;
+}
+
+.testimonios-boton-tiktok:hover {
+    background-color: #df1942;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 5px 25px
+                rgba(254, 44, 85, 0.3);
+}
+
+
+/* =========================================
+   INVITACION FINAL
+========================================= */
+
+.testimonios-invitacion {
+    width: 100%;
+
+    padding: 65px 25px;
+
+    background-color: #2c2929;
+
+    text-align: center;
+}
+
+
+/* TITULO */
+
+.testimonios-invitacion h2 {
+    color: #e06acd;
+
+    font-size: clamp(28px, 3vw, 45px);
+
+    margin-bottom: 20px;
+}
+
+
+/* DESCRIPCION */
+
+.testimonios-invitacion p {
+    color: #ffffff;
+
+    font-size: 20px;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   BOTON WHATSAPP
+========================================= */
+
+.testimonios-whatsapp {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 15px 30px;
+
+    background-color: #128c3e;
+
+    color: #ffffff;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    border-radius: 50px;
+
+    transition: all 0.3s ease;
+}
+
+.testimonios-whatsapp i {
+    font-size: 25px;
+}
+
+.testimonios-whatsapp:hover {
+    background-color: #08752e;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   METODOS DE PAGO DEL FOOTER
+========================================= */
+
+body:has(.pagina-testimonios) .footer-pagos img {
+    width: 35px !important;
+    height: 25px !important;
+
+    min-width: 35px !important;
+    max-width: 35px !important;
+
+    min-height: 25px !important;
+    max-height: 25px !important;
+
+    object-fit: contain !important;
+
+    flex: 0 0 35px !important;
+}
+
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+.pagina-testimonios a:focus-visible,
+.pagina-testimonios video:focus-visible {
+    outline: 3px solid #d4199c;
+
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .testimonios-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 25px;
+    }
+
+    .testimonios-tiktok {
+        gap: 25px;
+
+        padding: 50px 5%;
+    }
+
+    .testimonios-tiktok-texto p {
+        font-size: 18px;
+    }
+
+    .testimonio-video {
+        max-height: 420px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 600px) {
+
+    .pagina-testimonios {
+        margin-top: 15px;
+    }
+
+    /* PORTADA */
+
+    .testimonios-portada {
+        min-height: 300px;
+
+        padding: 35px 20px;
+    }
+
+    .testimonios-etiqueta {
+        font-size: 11px;
+
+        letter-spacing: 2px;
+    }
+
+    .testimonios-portada h1 {
+        font-size: 30px;
+    }
+
+    /* GALERIA */
+
+    .testimonios-galeria {
+        padding: 40px 20px;
+    }
+
+    .testimonios-grid {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .testimonio-card {
+        max-width: 380px;
+
+        margin: 0 auto;
+    }
+
+    .testimonio-video {
+        max-height: 470px;
+    }
+
+    .testimonios-subtitulo {
+        font-size: 17px;
+    }
+
+    .testimonio-descripcion h3 {
+        font-size: 21px;
+    }
+
+    /* TIKTOK */
+
+    .testimonios-tiktok {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+        padding: 40px 25px;
+
+        text-align: center;
+    }
+
+    .testimonios-tiktok-logo {
+        min-height: 130px;
+    }
+
+    .testimonios-tiktok-logo i {
+        font-size: 100px;
+    }
+
+    .testimonios-tiktok-texto p {
+        font-size: 17px;
+    }
+
+    .testimonios-boton-tiktok {
+        font-size: 13px;
+
+        padding: 14px 18px;
+    }
+
+    /* INVITACION */
+
+    .testimonios-invitacion {
+        padding: 40px 20px;
+    }
+
+    .testimonios-invitacion p {
+        font-size: 17px;
+    }
+
+    .testimonios-whatsapp {
+        font-size: 15px;
+
+        padding: 12px 22px;
+    }
+
+}
+
+
+/* =========================================
+   REDUCIR ANIMACIONES
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pagina-testimonios * {
+        transition: none !important;
+    }
+
+}
+
+/*-------DE TODOS LOS SERVICIOS----*/
+
+
+/* =========================================
+   ESCUELA DE MANEJO PARTNERS
+   PAGINA: SERVICIOS Y SUBPAGINAS
+========================================= */
+
+
+/* PESTAÑA ACTIVA */
+
+nav a.menu-activo {
+    color: #e06acd;
+}
+
+
+/* CONTENEDOR GENERAL */
+
+.pagina-servicios {
+    width: 100%;
+    max-width: 2000px;
+
+    margin: 25px auto 0;
+
+    overflow: hidden;
+
+    font-family: "Outfit", sans-serif;
+}
+
+.pagina-servicios h1,
+.pagina-servicios h2,
+.pagina-servicios h3 {
+    font-family: "Young Serif", serif;
+}
+
+.pagina-servicios * {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   PORTADA PRINCIPAL
+========================================= */
+
+.servicios-portada {
+    position: relative;
+
+    width: 100%;
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 50px 25px;
+
+    background-color: #171515;
+
+    background-image:
+
+        linear-gradient(
+            rgba(23, 21, 21, 0.85),
+            rgba(23, 21, 21, 0.90)
+        ),
+
+        url("img/BANNER.png");
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    text-align: center;
+}
+
+
+/* ETIQUETA */
+
+.servicios-portada span {
+    color: #e06acd;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+
+/* TITULO */
+
+.servicios-portada h1 {
+    color: #ffffff;
+
+    font-size: clamp(32px, 4.5vw, 70px);
+
+    line-height: 1.3;
+
+    margin-bottom: 15px;
+}
+
+
+/* SUBTITULO */
+
+.servicios-portada p {
+    color: #e06acd;
+
+    font-size: clamp(17px, 1.6vw, 25px);
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   SERVICIOS PRINCIPALES
+========================================= */
+
+.servicios-principales {
+    width: 100%;
+
+    padding: 55px 3%;
+
+    background-color: #cc95c6;
+}
+
+
+/* CUATRO COLUMNAS */
+
+.servicios-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    align-items: stretch;
+
+    gap: 25px;
+
+    width: 100%;
+    max-width: 1800px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   TARJETAS
+========================================= */
+
+.servicio-card {
+    width: 100%;
+
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: #171515;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    box-shadow: 0 6px 20px
+                rgba(0, 0, 0, 0.20);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.servicio-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 12px 25px
+                rgba(0, 0, 0, 0.30);
+}
+
+
+/* =========================================
+   IMAGENES
+========================================= */
+
+.servicio-imagen {
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 10;
+
+    background-color: #383434;
+
+    overflow: hidden;
+}
+
+.servicio-imagen img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.5s ease;
+}
+
+.servicio-card:hover .servicio-imagen img {
+    transform: scale(1.06);
+}
+
+
+/* FILTRO FUCSIA */
+
+.servicio-imagen::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        transparent 50%,
+        rgba(212, 25, 156, 0.25)
+    );
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   CONTENIDO DE LA TARJETA
+========================================= */
+
+.servicio-contenido {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    flex: 1;
+
+    padding: 0 22px 30px;
+
+    text-align: center;
+}
+
+
+/* ICONO CIRCULAR */
+
+.servicio-icono {
+    position: relative;
+
+    z-index: 2;
+
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-top: -32px;
+    margin-bottom: 20px;
+
+    background-color: #171515;
+
+    border: 2px solid #e06acd;
+    border-radius: 50%;
+}
+
+.servicio-icono i {
+    color: #e06acd;
+
+    font-size: 32px;
+}
+
+
+/* TITULOS */
+
+.servicio-contenido h2 {
+    width: 100%;
+
+    min-height: 85px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #e06acd;
+
+    font-size: clamp(19px, 1.7vw, 29px);
+
+    line-height: 1.35;
+
+    margin-bottom: 18px;
+}
+
+
+/* DESCRIPCION */
+
+.servicio-contenido p {
+    width: 100%;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    text-align: left;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   LISTA DE SERVICIOS
+========================================= */
+
+.servicio-lista {
+    width: 100%;
+
+    list-style: none;
+
+    margin-bottom: 25px;
+}
+
+.servicio-lista li {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    padding: 13px 0;
+
+    color: #ffffff;
+
+    font-size: 16px;
+
+    line-height: 1.5;
+
+    text-align: left;
+
+    border-bottom: 1px solid #51424e;
+}
+
+.servicio-lista i {
+    flex-shrink: 0;
+
+    color: #e06acd;
+
+    font-size: 18px;
+}
+
+
+/* =========================================
+   PRECIO
+========================================= */
+
+.servicio-precio {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    margin: 5px 0 25px;
+}
+
+.servicio-precio span {
+    color: #cc95c6;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+}
+
+.servicio-precio strong {
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 40px;
+    font-weight: 800;
+}
+
+
+/* =========================================
+   BOTON VER MAS
+========================================= */
+
+.servicio-boton {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    width: 100%;
+
+    margin-top: auto;
+
+    padding: 14px 20px;
+
+    background-color: #e06acd;
+    color: #111111;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    text-align: center;
+    text-decoration: none;
+
+    border-radius: 7px;
+
+    transition: background-color 0.3s ease;
+}
+
+.servicio-boton i {
+    font-size: 19px;
+
+    transition: transform 0.3s ease;
+}
+
+.servicio-boton:hover {
+    background-color: #cc95c6;
+}
+
+.servicio-boton:hover i {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   ASESORAMIENTO FINAL
+========================================= */
+
+.servicios-asesoramiento {
+    width: 100%;
+
+    padding: 60px 25px;
+
+    background-color: #171515;
+
+    text-align: center;
+}
+
+.servicios-asesor-icono {
+    display: block;
+
+    color: #e06acd;
+
+    font-size: 60px;
+
+    margin-bottom: 15px;
+}
+
+.servicios-asesoramiento h2 {
+    color: #e06acd;
+
+    font-size: clamp(27px, 3vw, 45px);
+
+    margin-bottom: 20px;
+}
+
+.servicios-asesoramiento p {
+    max-width: 750px;
+
+    margin: 0 auto 25px;
+
+    color: #ffffff;
+
+    font-size: 20px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   BOTON WHATSAPP
+========================================= */
+
+.servicios-whatsapp {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 15px 30px;
+
+    background-color: #128c3e;
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    border-radius: 50px;
+
+    transition: all 0.3s ease;
+}
+
+.servicios-whatsapp i {
+    font-size: 24px;
+}
+
+.servicios-whatsapp:hover {
+    background-color: #08752e;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   SUBPAGINAS DE SERVICIOS
+========================================= */
+
+.servicio-detalle {
+    width: 100%;
+
+    padding: 45px 6% 65px;
+
+    background-color: #f4e1f0;
+
+    color: #222222;
+}
+
+
+/* BOTON REGRESAR */
+
+.servicio-regresar {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #303b8c;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    margin-bottom: 35px;
+}
+
+.servicio-regresar:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   PRESENTACION DE CADA SERVICIO
+========================================= */
+
+.servicio-detalle-presentacion {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 50px;
+
+    max-width: 1600px;
+
+    margin: 0 auto;
+}
+
+.servicio-detalle-presentacion img {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 10;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    box-shadow: 0 6px 20px
+                rgba(0, 0, 0, 0.15);
+}
+
+.servicio-detalle h2 {
+    color: #303b8c;
+
+    font-size: clamp(26px, 3vw, 42px);
+
+    line-height: 1.35;
+
+    margin-bottom: 20px;
+}
+
+.servicio-detalle p {
+    color: #222222;
+
+    font-size: 20px;
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   PRECIO EN SUBPAGINA
+========================================= */
+
+.detalle-precio {
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    margin-bottom: 25px;
+}
+
+.detalle-precio span {
+    color: #303b8c;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.detalle-precio strong {
+    color: #a31579;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 55px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   PAQUETES Y OPCIONES
+========================================= */
+
+.servicio-opciones {
+    width: 100%;
+
+    padding: 60px 5%;
+
+    background-color: #cc95c6;
+
+    text-align: center;
+}
+
+.servicio-opciones > h2 {
+    color: #171515;
+
+    font-size: clamp(28px, 3.5vw, 48px);
+
+    margin-bottom: 40px;
+}
+
+
+/* TRES COLUMNAS */
+
+.servicio-opciones-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    align-items: stretch;
+}
+
+
+/* DOS COLUMNAS */
+
+.servicio-opciones-grid.dos-columnas {
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    max-width: 1000px;
+}
+
+
+/* =========================================
+   TARJETAS DE PAQUETES
+========================================= */
+
+.servicio-opcion {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    padding: 35px 25px;
+
+    background-color: #171515;
+
+    border-radius: 14px;
+
+    box-shadow: 0 5px 20px
+                rgba(0, 0, 0, 0.15);
+
+    transition: transform 0.3s ease;
+}
+
+.servicio-opcion:hover {
+    transform: translateY(-5px);
+}
+
+.servicio-opcion > i {
+    display: block;
+
+    color: #e06acd;
+
+    font-size: 55px;
+
+    margin-bottom: 20px;
+}
+
+.servicio-opcion h3 {
+    color: #e06acd;
+
+    font-size: clamp(22px, 2.5vw, 32px);
+
+    margin-bottom: 15px;
+}
+
+.servicio-opcion p {
+    color: #ffffff;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   CIRCUITOS
+========================================= */
+
+.servicio-circuitos {
+    background-color: #2c2929;
+}
+
+.servicio-circuitos > h2 {
+    color: #ffffff;
+}
+
+.servicio-circuitos .servicio-opcion {
+    border: 1px solid #cc95c6;
+}
+
+
+/* =========================================
+   METODOS DE PAGO
+========================================= */
+
+body:has(.pagina-servicios) .footer-pagos img {
+    width: 35px !important;
+    height: 25px !important;
+
+    min-width: 35px !important;
+    max-width: 35px !important;
+
+    min-height: 25px !important;
+    max-height: 25px !important;
+
+    object-fit: contain !important;
+
+    flex: 0 0 35px !important;
+}
+
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+.pagina-servicios a:focus-visible {
+    outline: 3px solid #ffffff;
+
+    outline-offset: 4px;
+
+    box-shadow: 0 0 0 6px #303b8c;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .servicios-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 30px;
+    }
+
+    .servicio-contenido h2 {
+        font-size: 27px;
+
+        min-height: 70px;
+    }
+
+    .servicio-imagen {
+        aspect-ratio: 16 / 9;
+    }
+
+    .servicio-detalle-presentacion {
+        gap: 30px;
+    }
+
+    .servicio-opciones-grid {
+        gap: 20px;
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .servicio-detalle-presentacion {
+        grid-template-columns: 1fr;
+    }
+
+    .servicio-detalle-presentacion img {
+        max-width: 750px;
+
+        margin: 0 auto;
+    }
+
+    .servicio-opciones-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 600px) {
+
+    .pagina-servicios {
+        margin-top: 15px;
+    }
+
+
+    /* PORTADA */
+
+    .servicios-portada {
+        min-height: 230px;
+
+        padding: 35px 20px;
+    }
+
+    .servicios-portada span {
+        font-size: 11px;
+
+        letter-spacing: 2px;
+    }
+
+    .servicios-portada h1 {
+        font-size: 32px;
+    }
+
+
+    /* TARJETAS PRINCIPALES */
+
+    .servicios-principales {
+        padding: 30px 20px;
+    }
+
+    .servicios-grid {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .servicio-card {
+        max-width: 450px;
+
+        margin: 0 auto;
+    }
+
+    .servicio-contenido h2 {
+        min-height: auto;
+
+        font-size: 25px;
+    }
+
+    .servicio-contenido p {
+        font-size: 16px;
+    }
+
+
+    /* SUBPAGINAS */
+
+    .servicio-detalle {
+        padding: 30px 20px 40px;
+    }
+
+    .servicio-detalle-presentacion {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .servicio-detalle p {
+        font-size: 17px;
+    }
+
+
+    /* PAQUETES */
+
+    .servicio-opciones {
+        padding: 35px 20px;
+    }
+
+    .servicio-opciones-grid,
+    .servicio-opciones-grid.dos-columnas {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .servicio-opcion {
+        padding: 30px 20px;
+    }
+
+    .servicio-opcion p {
+        font-size: 17px;
+    }
+
+
+    /* ASESORAMIENTO */
+
+    .servicios-asesoramiento {
+        padding: 40px 20px;
+    }
+
+    .servicios-asesoramiento p {
+        font-size: 17px;
+    }
+
+
+    /* BOTONES */
+
+    .servicios-whatsapp {
+        font-size: 15px;
+
+        padding: 12px 22px;
+    }
+
+    .detalle-precio strong {
+        font-size: 45px;
+    }
+
+}
+
+
+/* =========================================
+   REDUCIR ANIMACIONES
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pagina-servicios * {
+        transition: none !important;
+    }
+
+    .servicio-card:hover,
+    .servicio-card:hover img,
+    .servicio-opcion:hover,
+    .servicio-boton:hover i,
+    .servicios-whatsapp:hover {
+        transform: none;
+    }
+
+}
+
+
+
+/* =========================================
+   ESCUELA DE MANEJO PARTNERS
+   PAGINA: CLASES DE MANEJO
+========================================= */
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.pagina-clases {
+    width: 100%;
+    max-width: 2000px;
+
+    margin: 25px auto 0;
+
+    overflow: hidden;
+
+    font-family: "Outfit", sans-serif;
+}
+
+.pagina-clases * {
+    box-sizing: border-box;
+}
+
+.pagina-clases h1,
+.pagina-clases h2,
+.pagina-clases h3 {
+    font-family: "Young Serif", serif;
+}
+
+
+/* =========================================
+   PORTADA
+========================================= */
+
+.clases-portada {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 300px;
+
+    padding: 50px 25px;
+
+    background-color: #171515;
+
+    background-image:
+        linear-gradient(
+            rgba(23, 21, 21, 0.80),
+            rgba(23, 21, 21, 0.90)
+        ),
+        url("img/servicio-manejo.png");
+
+    background-position: center;
+    background-size: cover;
+
+    text-align: center;
+}
+
+.clases-portada span {
+    color: #e06acd;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+.clases-portada h1 {
+    color: #ffffff;
+
+    font-size: clamp(32px, 4vw, 65px);
+
+    line-height: 1.3;
+
+    margin-bottom: 20px;
+}
+
+.clases-portada p {
+    color: #e06acd;
+
+    font-size: clamp(17px, 2vw, 25px);
+}
+
+
+/* =========================================
+   PRESENTACION DE LOS PAQUETES
+========================================= */
+
+.clases-presentacion {
+    width: 100%;
+
+    padding: 35px 5% 45px;
+
+    background-color: #f4e1f0;
+}
+
+.clases-regresar {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #303b8c;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    margin-bottom: 30px;
+}
+
+.clases-regresar:hover {
+    text-decoration: underline;
+}
+
+
+/* TITULO CENTRAL */
+
+.clases-titulo {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-bottom: 20px;
+}
+
+.clases-titulo h2 {
+    color: #303b8c;
+
+    font-size: clamp(27px, 3vw, 45px);
+
+    text-align: center;
+}
+
+.clases-titulo i {
+    color: #a31579;
+
+    font-size: 45px;
+}
+
+.clases-presentacion > p {
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    color: #333333;
+
+    font-size: 19px;
+
+    line-height: 1.7;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   SECCION DE PAQUETES
+========================================= */
+
+.clases-paquetes {
+    width: 100%;
+
+    padding: 50px 3%;
+
+    background-color: #cc95c6;
+}
+
+
+/* DISTRIBUCION EN CINCO COLUMNAS */
+
+.clases-paquetes-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+    gap: 20px;
+
+    max-width: 1800px;
+
+    margin: 0 auto;
+
+    align-items: stretch;
+}
+
+
+/* =========================================
+   TARJETAS DE PAQUETES
+========================================= */
+
+.paquete-card {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: #171515;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    box-shadow: 0 6px 20px
+                rgba(0, 0, 0, 0.20);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.paquete-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 12px 25px
+                rgba(0, 0, 0, 0.30);
+}
+
+
+/* =========================================
+   ENCABEZADO DE CADA PAQUETE
+========================================= */
+
+.paquete-encabezado {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 270px;
+
+    padding: 25px 15px;
+
+    background-color: #2c2929;
+
+    text-align: center;
+
+    border-bottom: 3px solid #e06acd;
+}
+
+.paquete-encabezado > i {
+    color: #e06acd;
+
+    font-size: 45px;
+
+    margin-bottom: 15px;
+}
+
+.paquete-encabezado > span {
+    color: #cc95c6;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 12px;
+}
+
+.paquete-encabezado h2 {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 65px;
+
+    color: #ffffff;
+
+    font-size: clamp(18px, 1.5vw, 25px);
+
+    line-height: 1.4;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   PRECIO DE CADA PAQUETE
+========================================= */
+
+.paquete-precio {
+    color: #e06acd;
+
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.paquete-precio strong {
+    font-size: clamp(40px, 3vw, 58px);
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   CONTENIDO DEL PAQUETE
+========================================= */
+
+.paquete-contenido {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 22px 18px;
+}
+
+.paquete-descripcion {
+    color: #f4e1f0;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+    margin-bottom: 18px;
+}
+
+.paquete-contenido h3 {
+    color: #e06acd;
+
+    font-size: 20px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   LISTA DE BENEFICIOS
+========================================= */
+
+.paquete-contenido ul {
+    list-style: none;
+
+    padding: 0;
+
+    margin: 0 0 25px;
+}
+
+.paquete-contenido li {
+    position: relative;
+
+    padding: 10px 0 10px 24px;
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    border-bottom: 1px solid #51424e;
+}
+
+.paquete-contenido li::before {
+    content: "\2713";
+
+    position: absolute;
+
+    top: 10px;
+    left: 0;
+
+    color: #e06acd;
+
+    font-weight: bold;
+
+    font-size: 17px;
+}
+
+
+/* =========================================
+   BOTONES LO QUIERO
+========================================= */
+
+.paquete-boton {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    margin-top: auto;
+
+    padding: 15px 12px;
+
+    background-color: #e06acd;
+
+    color: #111111;
+
+    border: none;
+
+    border-radius: 7px;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 15px;
+    font-weight: 800;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.paquete-boton i {
+    font-size: 22px;
+}
+
+.paquete-boton:hover {
+    background-color: #cc95c6;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   PRACTICAS EN CIRCUITOS
+========================================= */
+
+.clases-circuitos {
+    width: 100%;
+
+    padding: 60px 6%;
+
+    background-color: #171515;
+}
+
+.clases-circuitos > h2 {
+    color: #e06acd;
+
+    font-size: clamp(28px, 3.5vw, 48px);
+
+    text-align: center;
+
+    margin-bottom: 15px;
+}
+
+.circuitos-subtitulo {
+    color: #ffffff;
+
+    font-size: 19px;
+
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+
+/* DOS COLUMNAS */
+
+.circuitos-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 35px;
+
+    align-items: stretch;
+
+    max-width: 1400px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   TARJETAS DE CIRCUITOS
+========================================= */
+
+.circuito-card {
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+
+    background-color: #2c2929;
+
+    border: 1px solid #cc95c6;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+}
+
+.circuito-encabezado {
+    padding: 30px 20px;
+
+    background-color: #cc95c6;
+
+    text-align: center;
+}
+
+.circuito-encabezado > i {
+    display: block;
+
+    color: #303b8c;
+
+    font-size: 50px;
+
+    margin-bottom: 12px;
+}
+
+.circuito-encabezado h3 {
+    color: #303b8c;
+
+    font-size: clamp(25px, 2.5vw, 35px);
+
+    margin-bottom: 10px;
+}
+
+.circuito-encabezado p {
+    color: #222222;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+
+/* CONTENIDO */
+
+.circuito-contenido {
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 30px;
+}
+
+
+/* =========================================
+   TABLA DE PRECIOS
+========================================= */
+
+.circuito-tabla {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-bottom: 25px;
+}
+
+.circuito-tabla th {
+    padding: 15px 10px;
+
+    background-color: #171515;
+
+    color: #e06acd;
+
+    text-align: left;
+
+    font-size: 17px;
+}
+
+.circuito-tabla th:last-child {
+    text-align: right;
+}
+
+.circuito-tabla td {
+    padding: 15px 10px;
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    border-bottom: 1px solid #51424e;
+}
+
+.circuito-tabla td:last-child {
+    color: #e06acd;
+
+    font-size: 21px;
+    font-weight: 700;
+
+    text-align: right;
+
+    white-space: nowrap;
+}
+
+.circuito-tabla small {
+    display: block;
+
+    color: #cc95c6;
+
+    font-size: 13px;
+
+    margin-top: 3px;
+}
+
+
+/* =========================================
+   PRECIO CIRCUITO OFICIAL
+========================================= */
+
+.circuito-oficial-precio {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    flex: 1;
+
+    padding: 25px 15px;
+
+    margin-bottom: 20px;
+
+    background-color: #171515;
+
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+.circuito-oficial-precio i {
+    color: #e06acd;
+
+    font-size: 40px;
+
+    margin-bottom: 10px;
+}
+
+.circuito-oficial-precio h4 {
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+}
+
+.circuito-oficial-precio strong {
+    color: #e06acd;
+
+    font-size: 45px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   SELECTOR DE PRACTICAS
+========================================= */
+
+.circuito-contenido label {
+    color: #ffffff;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    margin-top: auto;
+    margin-bottom: 10px;
+}
+
+.circuito-contenido select {
+    width: 100%;
+
+    padding: 14px;
+
+    margin-bottom: 20px;
+
+    background-color: #ffffff;
+
+    color: #222222;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 17px;
+
+    border: 1px solid #cc95c6;
+
+    border-radius: 7px;
+}
+
+
+/* =========================================
+   SOLICITUD DE CITA
+========================================= */
+
+.clases-cita {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 35% 65%;
+
+    align-items: stretch;
+
+    background-color: #171515;
+}
+
+
+/* =========================================
+   FOTOGRAFIA DEL INSTRUCTOR
+========================================= */
+
+.clases-cita-imagen {
+    position: relative;
+
+    min-height: 700px;
+
+    overflow: hidden;
+
+    background-color: #100c86;
+}
+
+.clases-cita-imagen img {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center top;
+}
+
+
+/* =========================================
+   CONTENEDOR DEL FORMULARIO
+========================================= */
+
+.clases-cita-contenido {
+    padding: 45px 6%;
+
+    background-color: #2c2929;
+}
+
+.clases-cita-etiqueta {
+    display: block;
+
+    color: #cc95c6;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.clases-cita-contenido h2 {
+    color: #ffffff;
+
+    font-size: clamp(28px, 3vw, 43px);
+
+    line-height: 1.4;
+
+    margin-bottom: 10px;
+}
+
+.clases-cita-contenido h3 {
+    color: #e06acd;
+
+    font-size: clamp(22px, 2vw, 30px);
+
+    margin-bottom: 20px;
+}
+
+.clases-cita-contenido > p {
+    color: #ffffff;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   FORMULARIO
+========================================= */
+
+#form-cita-manejo {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+
+/* NOMBRE Y TELEFONO */
+
+.cita-fila {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+/* CADA CAMPO */
+
+.cita-campo {
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+
+    gap: 10px;
+}
+
+
+/* ETIQUETAS */
+
+.cita-campo label {
+    color: #ffffff;
+
+    font-size: 16px;
+
+    font-weight: 500;
+}
+
+.cita-campo label i {
+    color: #e06acd;
+
+    font-size: 19px;
+
+    margin-right: 8px;
+}
+
+
+/* =========================================
+   CAMPOS DE ENTRADA
+========================================= */
+
+.cita-campo input,
+.cita-campo select,
+.cita-campo textarea {
+    width: 100%;
+
+    min-width: 0;
+
+    padding: 15px;
+
+    background-color: #171515;
+
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 16px;
+
+    border: 1px solid #78556f;
+
+    border-radius: 7px;
+
+    outline: none;
+
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.cita-campo input::placeholder,
+.cita-campo textarea::placeholder {
+    color: #b9afb8;
+}
+
+.cita-campo select option {
+    background-color: #171515;
+
+    color: #ffffff;
+}
+
+.cita-campo input:focus,
+.cita-campo select:focus,
+.cita-campo textarea:focus {
+    border-color: #e06acd;
+
+    box-shadow: 0 0 0 3px
+                rgba(224, 106, 205, 0.15);
+}
+
+.cita-campo textarea {
+    min-height: 120px;
+
+    resize: vertical;
+}
+
+
+/* AVISO */
+
+.cita-aviso {
+    color: #d7cbd5;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+.cita-error {
+    color: #ff9a9a;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   BOTON SOLICITAR CITA
+========================================= */
+
+.cita-enviar {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    width: 100%;
+
+    padding: 17px 25px;
+
+    background-color: #128c3e;
+
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    border: none;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.cita-enviar i {
+    font-size: 24px;
+}
+
+.cita-enviar:hover {
+    background-color: #08752e;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   METODOS DE PAGO
+========================================= */
+
+body:has(.pagina-clases) .footer-pagos img {
+    width: 35px !important;
+    height: 25px !important;
+
+    min-width: 35px !important;
+    max-width: 35px !important;
+
+    min-height: 25px !important;
+    max-height: 25px !important;
+
+    object-fit: contain !important;
+
+    flex: 0 0 35px !important;
+}
+
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+.pagina-clases button:focus-visible,
+.pagina-clases a:focus-visible,
+.pagina-clases select:focus-visible {
+    outline: 3px solid #e06acd;
+
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   RESPONSIVE - COMPUTADORAS MEDIANAS
+========================================= */
+
+@media (max-width: 1450px) {
+
+    .clases-paquetes-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 25px;
+    }
+
+    .paquete-encabezado {
+        min-height: 250px;
+    }
+
+    .paquete-encabezado h2 {
+        font-size: 24px;
+    }
+
+    .paquete-contenido li {
+        font-size: 16px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .clases-paquetes-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .clases-cita {
+        grid-template-columns: 40% 60%;
+    }
+
+    .cita-fila {
+        grid-template-columns: 1fr;
+    }
+
+    .clases-cita-contenido {
+        padding: 35px 25px;
+    }
+
+    .circuitos-grid {
+        gap: 20px;
+    }
+
+    .circuito-contenido {
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 650px) {
+
+    .pagina-clases {
+        margin-top: 15px;
+    }
+
+    /* PORTADA */
+
+    .clases-portada {
+        min-height: 230px;
+
+        padding: 35px 20px;
+    }
+
+    .clases-portada span {
+        font-size: 11px;
+
+        letter-spacing: 2px;
+    }
+
+    .clases-portada h1 {
+        font-size: 30px;
+    }
+
+    /* PRESENTACION */
+
+    .clases-presentacion {
+        padding: 30px 20px;
+    }
+
+    .clases-titulo {
+        gap: 12px;
+    }
+
+    .clases-titulo i {
+        font-size: 25px;
+    }
+
+    .clases-titulo h2 {
+        font-size: 25px;
+    }
+
+    .clases-presentacion > p {
+        font-size: 16px;
+    }
+
+    /* PAQUETES */
+
+    .clases-paquetes {
+        padding: 30px 20px;
+    }
+
+    .clases-paquetes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .paquete-card {
+        width: 100%;
+
+        max-width: 450px;
+
+        margin: 0 auto;
+    }
+
+    .paquete-encabezado {
+        min-height: auto;
+
+        padding: 30px 15px;
+    }
+
+    .paquete-encabezado h2 {
+        min-height: auto;
+    }
+
+    .paquete-contenido {
+        padding: 25px;
+    }
+
+    /* CIRCUITOS */
+
+    .clases-circuitos {
+        padding: 35px 20px;
+    }
+
+    .circuitos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .circuitos-subtitulo {
+        font-size: 17px;
+    }
+
+    /* SOLICITUD DE CITA */
+
+    .clases-cita {
+        grid-template-columns: 1fr;
+    }
+
+    .clases-cita-imagen {
+        min-height: 430px;
+    }
+
+    .clases-cita-imagen img {
+        object-fit: contain;
+    }
+
+    .clases-cita-contenido {
+        padding: 35px 20px;
+    }
+
+    .cita-fila {
+        grid-template-columns: 1fr;
+    }
+
+    .cita-enviar {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =========================================
+   REDUCIR ANIMACIONES
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pagina-clases * {
+        transition: none !important;
+    }
+
+    .paquete-card:hover,
+    .paquete-boton:hover,
+    .cita-enviar:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================
+   ESCUELA DE MANEJO PARTNERS
+   PAGINA: SENSIBILIZACION
+========================================= */
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.pagina-sensibilizacion {
+    width: 100%;
+    max-width: 2000px;
+
+    margin: 25px auto 0;
+
+    overflow: hidden;
+
+    font-family: "Outfit", sans-serif;
+}
+
+.pagina-sensibilizacion * {
+    box-sizing: border-box;
+}
+
+.pagina-sensibilizacion h1,
+.pagina-sensibilizacion h2,
+.pagina-sensibilizacion h3 {
+    font-family: "Young Serif", serif;
+}
+
+
+/* =========================================
+   PORTADA PRINCIPAL
+========================================= */
+
+.sensibilizacion-portada {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+
+    min-height: 320px;
+
+    padding: 50px 25px;
+
+    background-color: #171515;
+
+    background-image:
+
+        linear-gradient(
+            rgba(23, 21, 21, 0.82),
+            rgba(23, 21, 21, 0.92)
+        ),
+
+        url("img/servicio-sensibilizacion.png");
+
+    background-position: center;
+
+    background-size: cover;
+
+    background-repeat: no-repeat;
+
+    text-align: center;
+}
+
+
+/* ETIQUETA SUPERIOR */
+
+.sensibilizacion-portada span {
+    color: #e06acd;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+
+/* TITULO PRINCIPAL */
+
+.sensibilizacion-portada h1 {
+    color: #ffffff;
+
+    font-size: clamp(30px, 4vw, 65px);
+
+    line-height: 1.3;
+
+    margin-bottom: 15px;
+}
+
+
+/* SUBTITULO */
+
+.sensibilizacion-portada h2 {
+    color: #e06acd;
+
+    font-size: clamp(24px, 2.5vw, 40px);
+
+    margin-bottom: 15px;
+}
+
+
+/* DESCRIPCION */
+
+.sensibilizacion-portada p {
+    color: #ffffff;
+
+    font-size: clamp(17px, 1.6vw, 23px);
+}
+
+
+/* =========================================
+   INFORMACION DEL CURSO
+========================================= */
+
+.sensibilizacion-informacion {
+    width: 100%;
+
+    padding: 40px 5% 60px;
+
+    background-color: #f4e1f0;
+}
+
+
+/* REGRESAR A SERVICIOS */
+
+.sensibilizacion-regresar {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #303b8c;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    margin-bottom: 35px;
+}
+
+.sensibilizacion-regresar:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   TITULO CENTRAL
+========================================= */
+
+.sensibilizacion-titulo {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-bottom: 45px;
+}
+
+.sensibilizacion-titulo h2 {
+    color: #303b8c;
+
+    font-size: clamp(25px, 3vw, 43px);
+
+    line-height: 1.4;
+
+    text-align: center;
+}
+
+.sensibilizacion-titulo i {
+    color: #a31579;
+
+    font-size: 45px;
+}
+
+
+/* =========================================
+   DISTRIBUCION DEL CONTENIDO
+========================================= */
+
+.sensibilizacion-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.2fr) minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 50px;
+
+    width: 100%;
+
+    max-width: 1600px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   COLUMNA IZQUIERDA
+========================================= */
+
+.sensibilizacion-etiqueta {
+    display: block;
+
+    color: #a31579;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.sensibilizacion-descripcion h3 {
+    color: #303b8c;
+
+    font-size: clamp(25px, 3vw, 42px);
+
+    margin-bottom: 25px;
+}
+
+.sensibilizacion-descripcion > p {
+    color: #333333;
+
+    font-size: 19px;
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+
+    text-align: left;
+}
+
+
+/* =========================================
+   BASE NORMATIVA
+========================================= */
+
+.sensibilizacion-norma {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 20px;
+
+    margin-top: 30px;
+
+    background-color: #ffffff;
+
+    border-left: 5px solid #a31579;
+
+    border-radius: 8px;
+}
+
+.sensibilizacion-norma > i {
+    flex-shrink: 0;
+
+    color: #a31579;
+
+    font-size: 35px;
+}
+
+.sensibilizacion-norma strong {
+    display: block;
+
+    color: #303b8c;
+
+    font-size: 18px;
+
+    margin-bottom: 5px;
+}
+
+.sensibilizacion-norma p {
+    color: #333333;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   IMAGEN DEL CURSO
+========================================= */
+
+.sensibilizacion-imagen {
+    width: 100%;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    background-color: #2c2929;
+
+    box-shadow: 0 8px 25px
+                rgba(0, 0, 0, 0.18);
+}
+
+.sensibilizacion-imagen img {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 10;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transition: transform 0.5s ease;
+}
+
+.sensibilizacion-imagen:hover img {
+    transform: scale(1.04);
+}
+
+
+/* =========================================
+   DURACION Y PRECIO
+========================================= */
+
+.sensibilizacion-datos {
+    width: 100%;
+
+    padding: 45px 5%;
+
+    background-color: #cc95c6;
+}
+
+.sensibilizacion-datos-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+
+    max-width: 1300px;
+
+    margin: 0 auto;
+}
+
+
+/* CADA DATO */
+
+.sensibilizacion-dato {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 25px 15px;
+
+    text-align: center;
+}
+
+
+/* ICONOS */
+
+.sensibilizacion-dato i {
+    color: #303b8c;
+
+    font-size: 55px;
+
+    margin-bottom: 15px;
+
+    transition: transform 0.3s ease;
+}
+
+.sensibilizacion-dato:hover i {
+    transform: scale(1.12);
+}
+
+
+/* TITULOS */
+
+.sensibilizacion-dato h3 {
+    color: #303b8c;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: clamp(30px, 4vw, 55px);
+
+    font-weight: 800;
+
+    margin-bottom: 8px;
+}
+
+.sensibilizacion-dato p {
+    color: #222222;
+
+    font-size: 19px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================
+   SECCION DE COTIZACION
+========================================= */
+
+.sensibilizacion-cotizacion {
+    width: 100%;
+
+    padding: 60px 25px;
+
+    background-color: #171515;
+
+    text-align: center;
+}
+
+
+/* ICONO */
+
+.sensibilizacion-asesor {
+    display: block;
+
+    color: #e06acd;
+
+    font-size: 60px;
+
+    margin-bottom: 20px;
+}
+
+
+/* TITULO */
+
+.sensibilizacion-cotizacion h2 {
+    color: #e06acd;
+
+    font-size: clamp(28px, 3.5vw, 48px);
+
+    margin-bottom: 20px;
+}
+
+.sensibilizacion-cotizacion > p {
+    color: #ffffff;
+
+    max-width: 750px;
+
+    margin: 0 auto 25px;
+
+    font-size: 19px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   PRECIO DESTACADO
+========================================= */
+
+.sensibilizacion-precio {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.sensibilizacion-precio span {
+    color: #cc95c6;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+}
+
+.sensibilizacion-precio strong {
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 65px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   BOTON COTIZA AQUI
+========================================= */
+
+.sensibilizacion-boton {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 16px 40px;
+
+    background-color: #e06acd;
+
+    color: #111111;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 800;
+
+    text-decoration: none;
+
+    border-radius: 7px;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.sensibilizacion-boton i {
+    font-size: 24px;
+}
+
+.sensibilizacion-boton:hover {
+    background-color: #cc95c6;
+
+    color: #111111;
+
+    transform: translateY(-4px);
+}
+
+
+/* =========================================
+   SECCION SOLICITUD DE CITA
+========================================= */
+
+.sensibilizacion-cita {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 35%) minmax(0, 65%);
+
+    align-items: stretch;
+
+    width: 100%;
+
+    background-color: #2c2929;
+}
+
+
+/* =========================================
+   FOTOGRAFIA DEL INSTRUCTOR
+========================================= */
+
+.sensibilizacion-cita-imagen {
+    position: relative;
+
+    min-height: 650px;
+
+    overflow: hidden;
+
+    background-color: #100c86;
+}
+
+.sensibilizacion-cita-imagen img {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center top;
+}
+
+
+/* =========================================
+   CONTENIDO DEL FORMULARIO
+========================================= */
+
+.sensibilizacion-cita-contenido {
+    padding: 45px 6%;
+
+    background-color: #2c2929;
+}
+
+.sensibilizacion-cita-etiqueta {
+    display: block;
+
+    color: #cc95c6;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+
+/* TITULO PRINCIPAL */
+
+.sensibilizacion-cita-contenido h2 {
+    color: #ffffff;
+
+    font-size: clamp(27px, 3vw, 43px);
+
+    line-height: 1.4;
+
+    margin-bottom: 10px;
+}
+
+
+/* SUBTITULO */
+
+.sensibilizacion-cita-contenido h3 {
+    color: #e06acd;
+
+    font-size: clamp(21px, 2.3vw, 30px);
+
+    margin-bottom: 20px;
+}
+
+
+/* DESCRIPCION */
+
+.sensibilizacion-cita-contenido > p {
+    color: #ffffff;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   FORMULARIO
+========================================= */
+
+#form-sensibilizacion {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+
+/* NOMBRE Y TELEFONO EN UNA FILA */
+
+.sensibilizacion-fila {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+/* CONTENEDOR DE CADA CAMPO */
+
+.sensibilizacion-campo {
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+
+    gap: 10px;
+}
+
+
+/* =========================================
+   ETIQUETAS DEL FORMULARIO
+========================================= */
+
+.sensibilizacion-campo label {
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 500;
+}
+
+.sensibilizacion-campo label i {
+    color: #e06acd;
+
+    font-size: 19px;
+
+    margin-right: 8px;
+}
+
+
+/* =========================================
+   CAMPOS DE ENTRADA
+========================================= */
+
+.sensibilizacion-campo input,
+.sensibilizacion-campo textarea {
+    display: block;
+
+    width: 100%;
+
+    min-width: 0;
+
+    padding: 15px;
+
+    background-color: #171515;
+
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 16px;
+
+    border: 1px solid #78556f;
+
+    border-radius: 7px;
+
+    outline: none;
+
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* TEXTOS DE EJEMPLO */
+
+.sensibilizacion-campo input::placeholder,
+.sensibilizacion-campo textarea::placeholder {
+    color: #b9afb8;
+}
+
+
+/* CAMPO SELECCIONADO */
+
+.sensibilizacion-campo input:focus,
+.sensibilizacion-campo textarea:focus {
+    border-color: #e06acd;
+
+    box-shadow: 0 0 0 3px
+                rgba(224, 106, 205, 0.15);
+}
+
+
+/* AREA DE MENSAJE */
+
+.sensibilizacion-campo textarea {
+    min-height: 140px;
+
+    resize: vertical;
+}
+
+
+/* =========================================
+   AVISO Y ERRORES
+========================================= */
+
+.sensibilizacion-aviso {
+    color: #d7cbd5;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+.sensibilizacion-error {
+    color: #ff9a9a;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   BOTON SOLICITAR CITA
+========================================= */
+
+.sensibilizacion-enviar {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    width: 100%;
+
+    padding: 17px 20px;
+
+    background-color: #128c3e;
+
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    border: none;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.sensibilizacion-enviar i {
+    font-size: 24px;
+}
+
+.sensibilizacion-enviar:hover {
+    background-color: #08752e;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   METODOS DE PAGO DEL FOOTER
+========================================= */
+
+body:has(.pagina-sensibilizacion) .footer-pagos img {
+    width: 35px !important;
+    height: 25px !important;
+
+    min-width: 35px !important;
+    max-width: 35px !important;
+
+    min-height: 25px !important;
+    max-height: 25px !important;
+
+    object-fit: contain !important;
+
+    flex: 0 0 35px !important;
+}
+
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+.pagina-sensibilizacion a:focus-visible,
+.pagina-sensibilizacion button:focus-visible {
+    outline: 3px solid #303b8c;
+
+    outline-offset: 4px;
+
+    box-shadow: 0 0 0 6px #ffffff;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .sensibilizacion-grid {
+        gap: 30px;
+    }
+
+    .sensibilizacion-descripcion > p {
+        font-size: 17px;
+    }
+
+    .sensibilizacion-cita {
+        grid-template-columns:
+            minmax(0, 40%) minmax(0, 60%);
+    }
+
+    .sensibilizacion-fila {
+        grid-template-columns: 1fr;
+    }
+
+    .sensibilizacion-cita-contenido {
+        padding: 35px 25px;
+    }
+
+}
+
+
+@media (max-width: 850px) {
+
+    .sensibilizacion-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sensibilizacion-imagen {
+        max-width: 750px;
+
+        margin: 0 auto;
+    }
+
+    .sensibilizacion-titulo {
+        gap: 15px;
+    }
+
+    .sensibilizacion-titulo i {
+        font-size: 32px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 650px) {
+
+    .pagina-sensibilizacion {
+        margin-top: 15px;
+    }
+
+
+    /* PORTADA */
+
+    .sensibilizacion-portada {
+        min-height: 250px;
+
+        padding: 35px 20px;
+    }
+
+    .sensibilizacion-portada span {
+        font-size: 11px;
+
+        letter-spacing: 2px;
+    }
+
+    .sensibilizacion-portada h1 {
+        font-size: 30px;
+    }
+
+
+    /* INFORMACION */
+
+    .sensibilizacion-informacion {
+        padding: 30px 20px 40px;
+    }
+
+    .sensibilizacion-titulo {
+        gap: 10px;
+
+        margin-bottom: 30px;
+    }
+
+    .sensibilizacion-titulo i {
+        font-size: 25px;
+    }
+
+    .sensibilizacion-titulo h2 {
+        font-size: 23px;
+    }
+
+    .sensibilizacion-descripcion > p {
+        font-size: 16px;
+    }
+
+    .sensibilizacion-etiqueta {
+        font-size: 11px;
+    }
+
+    .sensibilizacion-norma {
+        padding: 15px;
+
+        gap: 12px;
+    }
+
+
+    /* DURACION Y PRECIO */
+
+    .sensibilizacion-datos {
+        padding: 30px 20px;
+    }
+
+    .sensibilizacion-datos-grid {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+    }
+
+    .sensibilizacion-dato {
+        padding: 15px;
+    }
+
+    .sensibilizacion-dato i {
+        font-size: 42px;
+    }
+
+    .sensibilizacion-dato h3 {
+        font-size: 40px;
+    }
+
+
+    /* COTIZACION */
+
+    .sensibilizacion-cotizacion {
+        padding: 40px 20px;
+    }
+
+    .sensibilizacion-cotizacion > p {
+        font-size: 17px;
+    }
+
+    .sensibilizacion-precio strong {
+        font-size: 55px;
+    }
+
+
+    /* SOLICITUD DE CITA */
+
+    .sensibilizacion-cita {
+        grid-template-columns: 1fr;
+    }
+
+    .sensibilizacion-cita-imagen {
+        min-height: 430px;
+    }
+
+    .sensibilizacion-cita-imagen img {
+        object-fit: contain;
+    }
+
+    .sensibilizacion-cita-contenido {
+        padding: 35px 20px;
+    }
+
+    .sensibilizacion-fila {
+        grid-template-columns: 1fr;
+    }
+
+    .sensibilizacion-enviar {
+        font-size: 14px;
+    }
+
+    .sensibilizacion-cita-contenido > p {
+        font-size: 16px;
+    }
+
+}
+
+
+/* =========================================
+   REDUCIR ANIMACIONES
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pagina-sensibilizacion * {
+        transition: none !important;
+    }
+
+    .sensibilizacion-imagen:hover img,
+    .sensibilizacion-dato:hover i,
+    .sensibilizacion-boton:hover,
+    .sensibilizacion-enviar:hover {
+        transform: none;
+    }
+
+}
+
+
+
+/* =========================================
+   ESCUELA DE MANEJO PARTNERS
+   PAGINA: MOTO Y MOTOTAXI
+========================================= */
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.pagina-moto {
+    width: 100%;
+    max-width: 2000px;
+
+    margin: 25px auto 0;
+
+    overflow: hidden;
+
+    font-family: "Outfit", sans-serif;
+}
+
+.pagina-moto * {
+    box-sizing: border-box;
+}
+
+.pagina-moto h1,
+.pagina-moto h2,
+.pagina-moto h3,
+.pagina-moto h4 {
+    font-family: "Young Serif", serif;
+}
+
+
+/* =========================================
+   PORTADA PRINCIPAL
+========================================= */
+
+.moto-portada {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 320px;
+
+    padding: 50px 25px;
+
+    background-color: #171515;
+
+    background-image:
+        linear-gradient(
+            rgba(23, 21, 21, 0.80),
+            rgba(23, 21, 21, 0.92)
+        ),
+        url("img/servicio-moto.png");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    text-align: center;
+}
+
+
+/* ETIQUETA SUPERIOR */
+
+.moto-portada span {
+    color: #e06acd;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+
+/* TITULO PRINCIPAL */
+
+.moto-portada h1 {
+    color: #ffffff;
+
+    font-size: clamp(32px, 4.5vw, 65px);
+
+    line-height: 1.3;
+
+    margin-bottom: 20px;
+}
+
+
+/* SUBTITULO */
+
+.moto-portada p {
+    color: #e06acd;
+
+    font-size: clamp(18px, 2vw, 25px);
+}
+
+
+/* =========================================
+   INFORMACION DEL SERVICIO
+========================================= */
+
+.moto-informacion {
+    width: 100%;
+
+    padding: 40px 5% 60px;
+
+    background-color: #f4e1f0;
+}
+
+
+/* BOTON REGRESAR */
+
+.moto-regresar {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #303b8c;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    margin-bottom: 35px;
+}
+
+.moto-regresar:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   TITULO CENTRAL
+========================================= */
+
+.moto-titulo {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-bottom: 45px;
+}
+
+.moto-titulo h2 {
+    color: #303b8c;
+
+    font-size: clamp(25px, 3vw, 43px);
+
+    line-height: 1.4;
+
+    text-align: center;
+}
+
+.moto-titulo i {
+    color: #a31579;
+
+    font-size: 45px;
+}
+
+
+/* =========================================
+   TEXTO E IMAGEN
+========================================= */
+
+.moto-informacion-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.2fr) minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 50px;
+
+    width: 100%;
+    max-width: 1600px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   DESCRIPCION DEL SERVICIO
+========================================= */
+
+.moto-etiqueta {
+    display: block;
+
+    color: #a31579;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.moto-descripcion h3 {
+    color: #303b8c;
+
+    font-size: clamp(25px, 3vw, 42px);
+
+    margin-bottom: 25px;
+}
+
+.moto-descripcion p {
+    color: #333333;
+
+    font-size: 19px;
+
+    line-height: 1.75;
+
+    margin-bottom: 20px;
+
+    text-align: left;
+}
+
+
+/* FRASE DESTACADA */
+
+.moto-frase {
+    display: block;
+
+    color: #a31579;
+
+    font-size: 22px;
+
+    line-height: 1.5;
+
+    margin: 25px 0;
+}
+
+
+/* =========================================
+   IMAGEN DE MOTO Y MOTOTAXI
+========================================= */
+
+.moto-imagen {
+    width: 100%;
+
+    overflow: hidden;
+
+    background-color: #2c2929;
+
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px
+                rgba(0, 0, 0, 0.18);
+}
+
+.moto-imagen img {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 10;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transition: transform 0.5s ease;
+}
+
+.moto-imagen:hover img {
+    transform: scale(1.04);
+}
+
+
+/* =========================================
+   BOTONES GENERALES
+========================================= */
+
+.moto-boton {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 16px 25px;
+
+    background-color: #e06acd;
+
+    color: #111111;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 800;
+
+    text-decoration: none;
+
+    text-align: center;
+
+    border-radius: 7px;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.moto-boton i {
+    font-size: 23px;
+}
+
+.moto-boton:hover {
+    background-color: #cc95c6;
+
+    color: #111111;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   SECCION DE PAQUETES
+========================================= */
+
+.moto-paquetes {
+    width: 100%;
+
+    padding: 60px 5%;
+
+    background-color: #cc95c6;
+
+    scroll-margin-top: 20px;
+}
+
+.moto-paquetes > h2 {
+    color: #171515;
+
+    font-size: clamp(28px, 3.5vw, 48px);
+
+    text-align: center;
+
+    margin-bottom: 15px;
+}
+
+.moto-paquetes-subtitulo {
+    color: #333333;
+
+    font-size: 20px;
+
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+
+/* =========================================
+   DISTRIBUCION DE LOS PAQUETES
+========================================= */
+
+.moto-paquetes-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 35px;
+
+    align-items: stretch;
+
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   TARJETAS
+========================================= */
+
+.moto-pack {
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+
+    background-color: #171515;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 6px 20px
+                rgba(0, 0, 0, 0.20);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.moto-pack:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 12px 30px
+                rgba(0, 0, 0, 0.28);
+}
+
+
+/* =========================================
+   ENCABEZADO DE CADA PAQUETE
+========================================= */
+
+.moto-pack-encabezado {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 230px;
+
+    padding: 30px 20px;
+
+    background-color: #2c2929;
+
+    border-bottom: 3px solid #e06acd;
+
+    text-align: center;
+}
+
+.moto-pack-encabezado > i {
+    color: #e06acd;
+
+    font-size: 65px;
+
+    margin-bottom: 15px;
+}
+
+.moto-pack-encabezado span {
+    color: #cc95c6;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+}
+
+.moto-pack-encabezado h3 {
+    color: #e06acd;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 65px;
+
+    font-weight: 800;
+
+    margin-top: 10px;
+}
+
+
+/* =========================================
+   CONTENIDO DE LOS PAQUETES
+========================================= */
+
+.moto-pack-contenido {
+    display: flex;
+
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 30px;
+}
+
+.moto-pack-contenido h4 {
+    color: #e06acd;
+
+    font-size: clamp(25px, 3vw, 36px);
+
+    text-align: center;
+
+    margin-bottom: 15px;
+}
+
+.moto-pack-contenido > p {
+    color: #ffffff;
+
+    font-size: 20px;
+
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+
+/* LISTA DE BENEFICIOS */
+
+.moto-pack-contenido ul {
+    list-style: none;
+
+    margin: 0 0 30px;
+
+    padding: 0;
+}
+
+.moto-pack-contenido li {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    padding: 15px 0;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    border-bottom: 1px solid #51424e;
+}
+
+.moto-pack-contenido li i {
+    flex-shrink: 0;
+
+    color: #e06acd;
+
+    font-size: 20px;
+}
+
+
+/* BOTONES ALINEADOS */
+
+.moto-pack-contenido .moto-boton {
+    width: 100%;
+
+    margin-top: auto;
+}
+
+
+/* =========================================
+   EXAMEN MEDICO
+========================================= */
+
+.moto-examen {
+    width: 100%;
+
+    padding: 60px 25px;
+
+    background-color: #171515;
+
+    text-align: center;
+}
+
+.moto-examen-icono {
+    color: #e06acd;
+
+    font-size: 65px;
+
+    margin-bottom: 20px;
+}
+
+.moto-examen h2 {
+    color: #e06acd;
+
+    font-size: clamp(28px, 3.5vw, 48px);
+
+    margin-bottom: 20px;
+}
+
+.moto-examen > p {
+    max-width: 750px;
+
+    margin: 0 auto 25px;
+
+    color: #ffffff;
+
+    font-size: 19px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   PRECIO DEL EXAMEN MEDICO
+========================================= */
+
+.moto-precio {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.moto-precio span {
+    color: #cc95c6;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+}
+
+.moto-precio strong {
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 65px;
+
+    font-weight: 800;
+}
+
+
+/* BOTON CONSULTAR PAGO */
+
+.moto-boton-pago {
+    min-width: 250px;
+}
+
+
+/* NOTA DEL PRECIO */
+
+.moto-examen .moto-precio-nota {
+    margin: 20px auto 0;
+
+    color: #d7cbd5;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   SOLICITUD DE CITA
+========================================= */
+
+.moto-cita {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 35%) minmax(0, 65%);
+
+    align-items: stretch;
+
+    width: 100%;
+
+    background-color: #2c2929;
+}
+
+
+/* =========================================
+   FOTOGRAFIA DEL INSTRUCTOR
+========================================= */
+
+.moto-cita-imagen {
+    position: relative;
+
+    min-height: 700px;
+
+    overflow: hidden;
+
+    background-color: #100c86;
+}
+
+.moto-cita-imagen img {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center top;
+}
+
+
+/* =========================================
+   CONTENIDO DEL FORMULARIO
+========================================= */
+
+.moto-cita-contenido {
+    padding: 45px 6%;
+
+    background-color: #2c2929;
+}
+
+.moto-cita-etiqueta {
+    display: block;
+
+    color: #cc95c6;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.moto-cita-contenido h2 {
+    color: #ffffff;
+
+    font-size: clamp(27px, 3vw, 43px);
+
+    line-height: 1.4;
+
+    margin-bottom: 10px;
+}
+
+.moto-cita-contenido h3 {
+    color: #e06acd;
+
+    font-size: clamp(21px, 2.3vw, 30px);
+
+    margin-bottom: 20px;
+}
+
+.moto-cita-contenido > p {
+    color: #ffffff;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   FORMULARIO
+========================================= */
+
+#form-moto {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+
+/* NOMBRE Y TELEFONO */
+
+.moto-fila {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+/* CONTENEDOR DE CADA CAMPO */
+
+.moto-campo {
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+
+    gap: 10px;
+}
+
+
+/* =========================================
+   ETIQUETAS
+========================================= */
+
+.moto-campo label {
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 500;
+}
+
+.moto-campo label i {
+    color: #e06acd;
+
+    font-size: 19px;
+
+    margin-right: 8px;
+}
+
+
+/* =========================================
+   CAMPOS DE ENTRADA
+========================================= */
+
+.moto-campo input,
+.moto-campo select,
+.moto-campo textarea {
+    display: block;
+
+    width: 100%;
+
+    min-width: 0;
+
+    padding: 15px;
+
+    background-color: #171515;
+
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 16px;
+
+    border: 1px solid #78556f;
+
+    border-radius: 7px;
+
+    outline: none;
+
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* TEXTOS DE EJEMPLO */
+
+.moto-campo input::placeholder,
+.moto-campo textarea::placeholder {
+    color: #b9afb8;
+}
+
+
+/* OPCIONES DEL SELECTOR */
+
+.moto-campo select option {
+    background-color: #171515;
+
+    color: #ffffff;
+}
+
+
+/* CAMPOS SELECCIONADOS */
+
+.moto-campo input:focus,
+.moto-campo select:focus,
+.moto-campo textarea:focus {
+    border-color: #e06acd;
+
+    box-shadow: 0 0 0 3px
+                rgba(224, 106, 205, 0.15);
+}
+
+
+/* MENSAJE */
+
+.moto-campo textarea {
+    min-height: 130px;
+
+    resize: vertical;
+}
+
+
+/* =========================================
+   AVISO Y MENSAJES DE ERROR
+========================================= */
+
+.moto-aviso {
+    color: #d7cbd5;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+.moto-error {
+    color: #ff9a9a;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+.moto-error[hidden] {
+    display: none;
+}
+
+
+/* =========================================
+   BOTON SOLICITAR CITA
+========================================= */
+
+.moto-enviar {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    width: 100%;
+
+    padding: 17px 20px;
+
+    background-color: #128c3e;
+
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    border: none;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.moto-enviar i {
+    font-size: 24px;
+}
+
+.moto-enviar:hover {
+    background-color: #08752e;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   METODOS DE PAGO DEL FOOTER
+========================================= */
+
+body:has(.pagina-moto) .footer-pagos img {
+    width: 35px !important;
+    height: 25px !important;
+
+    min-width: 35px !important;
+    max-width: 35px !important;
+
+    min-height: 25px !important;
+    max-height: 25px !important;
+
+    object-fit: contain !important;
+
+    flex: 0 0 35px !important;
+}
+
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+.pagina-moto a:focus-visible,
+.pagina-moto button:focus-visible {
+    outline: 3px solid #303b8c;
+
+    outline-offset: 4px;
+
+    box-shadow: 0 0 0 6px #ffffff;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .moto-informacion-grid {
+        gap: 30px;
+    }
+
+    .moto-descripcion p {
+        font-size: 17px;
+    }
+
+    .moto-paquetes-grid {
+        gap: 25px;
+    }
+
+    .moto-cita {
+        grid-template-columns:
+            minmax(0, 40%) minmax(0, 60%);
+    }
+
+    .moto-fila {
+        grid-template-columns: 1fr;
+    }
+
+    .moto-cita-contenido {
+        padding: 35px 25px;
+    }
+
+}
+
+
+@media (max-width: 850px) {
+
+    .moto-informacion-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .moto-imagen {
+        max-width: 750px;
+
+        margin: 0 auto;
+    }
+
+    .moto-titulo {
+        gap: 15px;
+    }
+
+    .moto-titulo i {
+        font-size: 32px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 650px) {
+
+    .pagina-moto {
+        margin-top: 15px;
+    }
+
+
+    /* PORTADA */
+
+    .moto-portada {
+        min-height: 250px;
+
+        padding: 35px 20px;
+    }
+
+    .moto-portada span {
+        font-size: 11px;
+
+        letter-spacing: 2px;
+    }
+
+    .moto-portada h1 {
+        font-size: 30px;
+    }
+
+
+    /* INFORMACION */
+
+    .moto-informacion {
+        padding: 30px 20px 40px;
+    }
+
+    .moto-titulo {
+        gap: 10px;
+
+        margin-bottom: 30px;
+    }
+
+    .moto-titulo i {
+        font-size: 25px;
+    }
+
+    .moto-titulo h2 {
+        font-size: 23px;
+    }
+
+    .moto-descripcion p {
+        font-size: 16px;
+    }
+
+    .moto-frase {
+        font-size: 19px;
+    }
+
+    .moto-etiqueta {
+        font-size: 11px;
+    }
+
+    .moto-descripcion .moto-boton {
+        width: 100%;
+    }
+
+
+    /* PAQUETES */
+
+    .moto-paquetes {
+        padding: 35px 20px;
+    }
+
+    .moto-paquetes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .moto-pack {
+        width: 100%;
+
+        max-width: 450px;
+
+        margin: 0 auto;
+    }
+
+    .moto-pack-contenido {
+        padding: 25px;
+    }
+
+    .moto-paquetes-subtitulo {
+        font-size: 17px;
+    }
+
+    .moto-pack-encabezado h3 {
+        font-size: 55px;
+    }
+
+
+    /* EXAMEN MEDICO */
+
+    .moto-examen {
+        padding: 40px 20px;
+    }
+
+    .moto-examen > p {
+        font-size: 17px;
+    }
+
+    .moto-precio strong {
+        font-size: 55px;
+    }
+
+    .moto-boton-pago {
+        min-width: 0;
+
+        max-width: 100%;
+    }
+
+
+    /* SOLICITUD DE CITA */
+
+    .moto-cita {
+        grid-template-columns: 1fr;
+    }
+
+    .moto-cita-imagen {
+        min-height: 430px;
+    }
+
+    .moto-cita-imagen img {
+        object-fit: contain;
+    }
+
+    .moto-cita-contenido {
+        padding: 35px 20px;
+    }
+
+    .moto-fila {
+        grid-template-columns: 1fr;
+    }
+
+    .moto-cita-contenido > p {
+        font-size: 16px;
+    }
+
+    .moto-enviar {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =========================================
+   REDUCIR ANIMACIONES
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pagina-moto * {
+        transition: none !important;
+    }
+
+    .moto-imagen:hover img,
+    .moto-pack:hover,
+    .moto-boton:hover,
+    .moto-enviar:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================
+   ESCUELA DE MANEJO PARTNERS
+   PAGINA: EXAMEN MEDICO
+========================================= */
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.pagina-medico {
+    width: 100%;
+    max-width: 2000px;
+
+    margin: 25px auto 0;
+
+    overflow: hidden;
+
+    font-family: "Outfit", sans-serif;
+}
+
+.pagina-medico * {
+    box-sizing: border-box;
+}
+
+.pagina-medico h1,
+.pagina-medico h2,
+.pagina-medico h3 {
+    font-family: "Young Serif", serif;
+}
+
+.pagina-medico section {
+    width: 100%;
+}
+
+
+/* =========================================
+   PORTADA PRINCIPAL
+========================================= */
+
+.medico-portada {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 320px;
+
+    padding: 50px 25px;
+
+    background-color: #171515;
+
+    background-image:
+        linear-gradient(
+            rgba(23, 21, 21, 0.80),
+            rgba(23, 21, 21, 0.92)
+        ),
+        url("img/servicio-medico.png");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    text-align: center;
+}
+
+.medico-portada span {
+    color: #e06acd;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+.medico-portada h1 {
+    color: #ffffff;
+
+    font-size: clamp(32px, 4.5vw, 65px);
+
+    line-height: 1.3;
+
+    margin-bottom: 20px;
+}
+
+.medico-portada p {
+    color: #e06acd;
+
+    font-size: clamp(18px, 2vw, 25px);
+}
+
+
+/* =========================================
+   PRESENTACION PRINCIPAL
+========================================= */
+
+.medico-presentacion {
+    padding: 40px 5% 60px;
+
+    background-color: #f4e1f0;
+}
+
+
+/* BOTON REGRESAR */
+
+.medico-regresar {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #303b8c;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    margin-bottom: 35px;
+}
+
+.medico-regresar:hover {
+    text-decoration: underline;
+}
+
+
+/* TITULO CENTRAL */
+
+.medico-titulo {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-bottom: 45px;
+}
+
+.medico-titulo h2 {
+    color: #303b8c;
+
+    font-size: clamp(25px, 3vw, 43px);
+
+    line-height: 1.4;
+
+    text-align: center;
+}
+
+.medico-titulo > i {
+    color: #a31579;
+
+    font-size: 45px;
+
+    flex-shrink: 0;
+}
+
+
+/* DISTRIBUCION DEL CONTENIDO */
+
+.medico-presentacion-grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.2fr) minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 50px;
+
+    max-width: 1600px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   DESCRIPCION DEL EXAMEN
+========================================= */
+
+.medico-etiqueta {
+    display: block;
+
+    color: #a31579;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.medico-descripcion h2 {
+    color: #303b8c;
+
+    font-size: clamp(26px, 3vw, 45px);
+
+    line-height: 1.4;
+
+    margin-bottom: 25px;
+}
+
+.medico-descripcion > p {
+    color: #333333;
+
+    font-size: 19px;
+
+    line-height: 1.75;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   RESUMEN DEL EXAMEN
+========================================= */
+
+.medico-resumen {
+    padding: 25px;
+
+    margin: 30px 0;
+
+    background-color: #ffffff;
+
+    border-left: 5px solid #a31579;
+
+    border-radius: 10px;
+}
+
+.medico-resumen h3 {
+    color: #303b8c;
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+}
+
+.medico-resumen ul {
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+}
+
+.medico-resumen li {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 15px;
+
+    color: #333333;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    padding: 12px 0;
+}
+
+.medico-resumen li i {
+    color: #a31579;
+
+    font-size: 24px;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================
+   PRECIO DEL EXAMEN MEDICO
+========================================= */
+
+.medico-precio {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    margin: 25px 0;
+}
+
+.medico-precio span {
+    color: #303b8c;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+}
+
+.medico-precio strong {
+    color: #a31579;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: clamp(45px, 5vw, 75px);
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   IMAGEN PRINCIPAL DEL DOCTOR
+========================================= */
+
+.medico-imagen {
+    width: 100%;
+
+    overflow: hidden;
+
+    background-color: #2c2929;
+
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px
+                rgba(0, 0, 0, 0.18);
+}
+
+.medico-imagen img {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 4 / 5;
+
+    object-fit: cover;
+    object-position: center top;
+
+    transition: transform 0.5s ease;
+}
+
+.medico-imagen:hover img {
+    transform: scale(1.04);
+}
+
+
+/* =========================================
+   BOTONES GENERALES
+========================================= */
+
+.medico-boton {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    max-width: 100%;
+
+    padding: 16px 28px;
+
+    background-color: #e06acd;
+
+    color: #111111;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 16px;
+    font-weight: 800;
+
+    text-decoration: none;
+    text-align: center;
+
+    border-radius: 7px;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.medico-boton i {
+    font-size: 23px;
+}
+
+.medico-boton:hover {
+    background-color: #cc95c6;
+
+    color: #111111;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   DATOS IMPORTANTES
+========================================= */
+
+.medico-datos {
+    padding: 40px 5%;
+
+    background-color: #cc95c6;
+}
+
+.medico-datos-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+
+    max-width: 1300px;
+
+    margin: 0 auto;
+}
+
+.medico-dato {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px 10px;
+
+    text-align: center;
+}
+
+.medico-dato > i {
+    color: #303b8c;
+
+    font-size: 55px;
+
+    margin-bottom: 15px;
+}
+
+.medico-dato h3 {
+    color: #303b8c;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: clamp(30px, 4vw, 55px);
+
+    font-weight: 800;
+
+    margin-bottom: 8px;
+}
+
+.medico-dato p {
+    color: #222222;
+
+    font-size: 18px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================
+   ENCABEZADOS DE SECCIONES
+========================================= */
+
+.medico-encabezado-seccion {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
+
+    text-align: center;
+}
+
+.medico-encabezado-seccion > i {
+    color: #e06acd;
+
+    font-size: 40px;
+
+    flex-shrink: 0;
+}
+
+.medico-encabezado-seccion h2 {
+    color: #e06acd;
+
+    font-size: clamp(26px, 3vw, 45px);
+
+    line-height: 1.4;
+}
+
+.medico-texto-intro {
+    max-width: 1000px;
+
+    margin: 0 auto 35px;
+
+    color: #ffffff;
+
+    font-size: 19px;
+
+    line-height: 1.7;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   CERTIFICADO MEDICO
+========================================= */
+
+.medico-certificado {
+    padding: 60px 5%;
+
+    background-color: #171515;
+}
+
+.medico-certificado-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    align-items: stretch;
+
+    gap: 25px;
+
+    max-width: 1600px;
+
+    margin: 0 auto;
+}
+
+.medico-certificado-item {
+    padding: 30px 20px;
+
+    background-color: #2c2929;
+
+    border: 1px solid #78556f;
+
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+.medico-certificado-item > i {
+    display: block;
+
+    color: #e06acd;
+
+    font-size: 45px;
+
+    margin-bottom: 20px;
+}
+
+.medico-certificado-item h3 {
+    color: #e06acd;
+
+    font-size: 23px;
+
+    margin-bottom: 15px;
+}
+
+.medico-certificado-item p {
+    color: #ffffff;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+}
+
+
+/* CERTIFICADO MEDICO DESTACADO */
+
+.medico-certificado-nota {
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    max-width: 1400px;
+
+    padding: 30px;
+
+    margin: 35px auto 0;
+
+    background-color: #f4e1f0;
+
+    border-left: 5px solid #a31579;
+
+    border-radius: 10px;
+}
+
+.medico-certificado-nota > i {
+    flex-shrink: 0;
+
+    color: #a31579;
+
+    font-size: 50px;
+}
+
+.medico-certificado-nota h3 {
+    color: #303b8c;
+
+    font-size: 25px;
+
+    margin-bottom: 12px;
+}
+
+.medico-certificado-nota p {
+    color: #333333;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   REQUISITOS
+========================================= */
+
+.medico-requisitos {
+    padding: 60px 5%;
+
+    background-color: #cc95c6;
+}
+
+.medico-requisitos
+.medico-encabezado-seccion h2,
+
+.medico-requisitos
+.medico-encabezado-seccion > i {
+    color: #303b8c;
+}
+
+.medico-requisitos .medico-texto-intro {
+    color: #333333;
+}
+
+.medico-requisitos-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    align-items: stretch;
+
+    gap: 30px;
+
+    max-width: 1300px;
+
+    margin: 0 auto;
+}
+
+.medico-requisito {
+    padding: 35px;
+
+    background-color: #171515;
+
+    border-radius: 14px;
+
+    box-shadow: 0 6px 20px
+                rgba(0, 0, 0, 0.18);
+}
+
+.medico-requisito > i {
+    display: block;
+
+    color: #e06acd;
+
+    font-size: 50px;
+
+    margin-bottom: 20px;
+}
+
+.medico-requisito h3 {
+    color: #e06acd;
+
+    font-size: 27px;
+
+    margin-bottom: 25px;
+}
+
+.medico-requisito ul {
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+}
+
+.medico-requisito li {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    padding: 15px 0;
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    border-bottom: 1px solid #51424e;
+}
+
+.medico-requisito li i {
+    color: #e06acd;
+
+    flex-shrink: 0;
+}
+
+.medico-requisito > p {
+    color: #d7cbd5;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   CUATRO PASOS DEL EXAMEN
+========================================= */
+
+.medico-proceso {
+    padding: 60px 5%;
+
+    background-color: #f4e1f0;
+}
+
+.medico-proceso
+.medico-encabezado-seccion h2,
+
+.medico-proceso
+.medico-encabezado-seccion > i {
+    color: #303b8c;
+}
+
+.medico-pasos {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+
+    max-width: 1450px;
+
+    margin: 40px auto 0;
+}
+
+
+/* CADA PASO */
+
+.medico-paso {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 25px;
+
+    padding: 30px;
+
+    background-color: #ffffff;
+
+    border-left: 5px solid #a31579;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px
+                rgba(0, 0, 0, 0.08);
+}
+
+
+/* NUMERO DE PASO */
+
+.medico-paso-numero {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    flex-shrink: 0;
+
+    background-color: #303b8c;
+
+    color: #ffffff;
+
+    font-size: 28px;
+    font-weight: 800;
+
+    border-radius: 50%;
+}
+
+.medico-paso-contenido {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.medico-paso-contenido h3 {
+    color: #303b8c;
+
+    font-size: clamp(21px, 2.5vw, 32px);
+
+    line-height: 1.4;
+
+    margin-bottom: 18px;
+}
+
+.medico-paso-contenido p {
+    color: #333333;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    margin-bottom: 15px;
+}
+
+
+/* ENLACES */
+
+.medico-enlace {
+    display: inline-flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    color: #a31579;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    margin-top: 10px;
+}
+
+.medico-enlace:hover {
+    text-decoration: underline;
+}
+
+
+/* PRECIO DESTACADO EN PASO 2 */
+
+.medico-pago-nota {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 20px;
+
+    margin: 20px 0;
+
+    background-color: #f4e1f0;
+
+    border-radius: 10px;
+}
+
+.medico-pago-nota > i {
+    color: #a31579;
+
+    font-size: 40px;
+}
+
+.medico-pago-nota span {
+    display: block;
+
+    color: #333333;
+
+    font-size: 16px;
+}
+
+.medico-pago-nota strong {
+    display: block;
+
+    color: #a31579;
+
+    font-size: 35px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   CINCO EVALUACIONES MEDICAS
+========================================= */
+
+.medico-evaluaciones {
+    padding: 60px 5%;
+
+    background-color: #2c2929;
+
+    scroll-margin-top: 25px;
+}
+
+
+/* IMAGEN DE LAS EVALUACIONES */
+
+.medico-evaluaciones-imagen {
+    max-width: 1000px;
+
+    margin: 0 auto 40px;
+
+    overflow: hidden;
+
+    background-color: #171515;
+
+    border-radius: 15px;
+}
+
+.medico-evaluaciones-imagen img {
+    display: block;
+
+    width: 100%;
+
+    max-height: 450px;
+
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+}
+
+
+/* CINCO COLUMNAS */
+
+.medico-evaluaciones-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+    align-items: stretch;
+
+    gap: 25px;
+
+    max-width: 1800px;
+
+    margin: 0 auto;
+}
+
+
+/* TARJETA DE CADA EVALUACION */
+
+.medico-prueba {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    min-width: 0;
+
+    padding: 30px 20px;
+
+    background-color: #171515;
+
+    border-radius: 14px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 20px
+                rgba(0, 0, 0, 0.20);
+
+    transition: transform 0.3s ease;
+}
+
+.medico-prueba:hover {
+    transform: translateY(-5px);
+}
+
+.medico-prueba-icono {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 85px;
+    height: 85px;
+
+    background-color: #2c2929;
+
+    border: 2px solid #e06acd;
+
+    border-radius: 50%;
+
+    margin-bottom: 20px;
+}
+
+.medico-prueba-icono i {
+    color: #e06acd;
+
+    font-size: 40px;
+}
+
+.medico-prueba > span {
+    color: #cc95c6;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+.medico-prueba h3 {
+    color: #e06acd;
+
+    font-size: 23px;
+
+    line-height: 1.4;
+
+    margin-bottom: 20px;
+}
+
+.medico-prueba p {
+    color: #ffffff;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+.medico-prueba-nota {
+    padding: 15px;
+
+    margin-top: 20px;
+
+    background-color: #f4e1f0;
+
+    color: #303b8c;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    line-height: 1.5;
+
+    border-radius: 7px;
+}
+
+
+/* =========================================
+   VIGENCIA DEL EXAMEN MEDICO
+========================================= */
+
+.medico-vigencia {
+    padding: 60px 5%;
+
+    background-color: #cc95c6;
+
+    text-align: center;
+}
+
+.medico-vigencia-icono {
+    color: #303b8c;
+
+    font-size: 65px;
+
+    margin-bottom: 20px;
+}
+
+.medico-vigencia h2 {
+    color: #303b8c;
+
+    font-size: clamp(28px, 3.5vw, 48px);
+
+    margin-bottom: 20px;
+}
+
+
+/* TIEMPO DE VIGENCIA */
+
+.medico-vigencia-tiempo {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    margin: 20px 0 30px;
+}
+
+.medico-vigencia-tiempo strong {
+    color: #303b8c;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 110px;
+
+    font-weight: 900;
+
+    line-height: 1;
+}
+
+.medico-vigencia-tiempo span {
+    color: #303b8c;
+
+    font-size: 25px;
+
+    font-weight: 800;
+
+    letter-spacing: 5px;
+}
+
+.medico-vigencia > p {
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    color: #222222;
+
+    font-size: 20px;
+
+    line-height: 1.7;
+}
+
+
+/* AVISO IMPORTANTE */
+
+.medico-vigencia-aviso {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    max-width: 1000px;
+
+    padding: 25px;
+
+    margin: 30px auto 0;
+
+    background-color: #f4e1f0;
+
+    border-left: 5px solid #a31579;
+
+    border-radius: 10px;
+
+    text-align: left;
+}
+
+.medico-vigencia-aviso > i {
+    flex-shrink: 0;
+
+    color: #a31579;
+
+    font-size: 35px;
+}
+
+.medico-vigencia-aviso p {
+    color: #333333;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   SECCION SOLICITUD DE CITA
+========================================= */
+
+.medico-cita {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 35%) minmax(0, 65%);
+
+    align-items: stretch;
+
+    background-color: #2c2929;
+
+    scroll-margin-top: 25px;
+}
+
+
+/* IMAGEN DE LA ASESORA */
+
+.medico-cita-imagen {
+    position: relative;
+
+    min-height: 750px;
+
+    overflow: hidden;
+
+    background-color: #0869ef;
+}
+
+.medico-cita-imagen img {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center top;
+}
+
+
+/* CONTENEDOR DEL FORMULARIO */
+
+.medico-cita-contenido {
+    padding: 45px 6%;
+
+    background-color: #2c2929;
+}
+
+.medico-cita-etiqueta {
+    display: block;
+
+    color: #cc95c6;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.medico-cita-contenido h2 {
+    color: #ffffff;
+
+    font-size: clamp(27px, 3vw, 43px);
+
+    line-height: 1.4;
+
+    margin-bottom: 12px;
+}
+
+.medico-cita-contenido h3 {
+    color: #e06acd;
+
+    font-size: clamp(21px, 2.3vw, 30px);
+
+    margin-bottom: 20px;
+}
+
+.medico-cita-contenido > p {
+    color: #ffffff;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   FORMULARIO
+========================================= */
+
+#form-medico {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.medico-fila {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.medico-campo {
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+
+    gap: 10px;
+}
+
+
+/* ETIQUETAS */
+
+.medico-campo label {
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 500;
+}
+
+.medico-campo label i {
+    color: #e06acd;
+
+    font-size: 19px;
+
+    margin-right: 8px;
+}
+
+
+/* CAMPOS DE ENTRADA */
+
+.medico-campo input,
+.medico-campo select,
+.medico-campo textarea {
+    display: block;
+
+    width: 100%;
+
+    min-width: 0;
+
+    padding: 15px;
+
+    background-color: #171515;
+
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 16px;
+
+    border: 1px solid #78556f;
+
+    border-radius: 7px;
+
+    outline: none;
+
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.medico-campo input::placeholder,
+.medico-campo textarea::placeholder {
+    color: #b9afb8;
+}
+
+.medico-campo select option {
+    color: #ffffff;
+
+    background-color: #171515;
+}
+
+
+/* CAMPOS SELECCIONADOS */
+
+.medico-campo input:focus,
+.medico-campo select:focus,
+.medico-campo textarea:focus {
+    border-color: #e06acd;
+
+    box-shadow: 0 0 0 3px
+                rgba(224, 106, 205, 0.15);
+}
+
+.medico-campo textarea {
+    min-height: 120px;
+
+    resize: vertical;
+}
+
+
+/* AVISO Y ERRORES */
+
+.medico-aviso {
+    color: #d7cbd5;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+.medico-error {
+    color: #ff9a9a;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+.medico-error[hidden] {
+    display: none;
+}
+
+
+/* =========================================
+   BOTON ENVIAR
+========================================= */
+
+.medico-enviar {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    width: 100%;
+
+    padding: 17px 20px;
+
+    background-color: #128c3e;
+
+    color: #ffffff;
+
+    font-family: "Outfit", sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    border: none;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.medico-enviar i {
+    font-size: 24px;
+}
+
+.medico-enviar:hover {
+    background-color: #08752e;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   CONTACTO FINAL
+========================================= */
+
+.medico-contacto-final {
+    padding: 55px 25px;
+
+    background-color: #171515;
+
+    text-align: center;
+}
+
+.medico-contacto-final > i {
+    display: block;
+
+    color: #e06acd;
+
+    font-size: 55px;
+
+    margin-bottom: 20px;
+}
+
+.medico-contacto-final h2 {
+    color: #e06acd;
+
+    font-size: clamp(27px, 3vw, 43px);
+
+    margin-bottom: 20px;
+}
+
+.medico-contacto-final p {
+    color: #ffffff;
+
+    font-size: 19px;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+/* BOTON WHATSAPP */
+
+.medico-whatsapp {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 15px 30px;
+
+    background-color: #128c3e;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    border-radius: 50px;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.medico-whatsapp i {
+    font-size: 24px;
+}
+
+.medico-whatsapp:hover {
+    background-color: #08752e;
+
+    transform: translateY(-3px);
+}
+
+
+/* FUENTE OFICIAL */
+
+.medico-fuente {
+    display: block;
+
+    width: fit-content;
+
+    margin: 25px auto 0;
+
+    color: #cc95c6;
+
+    font-size: 14px;
+
+    text-decoration: underline;
+}
+
+.medico-fuente i {
+    margin-left: 5px;
+}
+
+
+/* =========================================
+   METODOS DE PAGO DEL FOOTER
+========================================= */
+
+body:has(.pagina-medico) .footer-pagos img {
+    width: 35px !important;
+    height: 25px !important;
+
+    min-width: 35px !important;
+    max-width: 35px !important;
+
+    min-height: 25px !important;
+    max-height: 25px !important;
+
+    object-fit: contain !important;
+
+    flex: 0 0 35px !important;
+}
+
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+.pagina-medico a:focus-visible,
+.pagina-medico button:focus-visible {
+    outline: 3px solid #303b8c;
+
+    outline-offset: 4px;
+
+    box-shadow: 0 0 0 6px #ffffff;
+}
+
+
+/* =========================================
+   RESPONSIVE - COMPUTADORAS MEDIANAS
+========================================= */
+
+@media (max-width: 1450px) {
+
+    .medico-evaluaciones-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+    .medico-certificado-grid {
+        gap: 20px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .medico-presentacion-grid {
+        gap: 30px;
+    }
+
+    .medico-descripcion > p {
+        font-size: 17px;
+    }
+
+    .medico-certificado-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .medico-evaluaciones-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .medico-cita {
+        grid-template-columns:
+            minmax(0, 40%) minmax(0, 60%);
+    }
+
+    .medico-fila {
+        grid-template-columns: 1fr;
+    }
+
+    .medico-cita-contenido {
+        padding: 35px 25px;
+    }
+
+}
+
+
+@media (max-width: 850px) {
+
+    .medico-presentacion-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .medico-imagen {
+        max-width: 600px;
+
+        margin: 0 auto;
+    }
+
+    .medico-titulo {
+        gap: 15px;
+    }
+
+    .medico-titulo > i {
+        font-size: 32px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 650px) {
+
+    .pagina-medico {
+        margin-top: 15px;
+    }
+
+
+    /* PORTADA */
+
+    .medico-portada {
+        min-height: 250px;
+
+        padding: 35px 20px;
+    }
+
+    .medico-portada span {
+        font-size: 11px;
+
+        letter-spacing: 2px;
+    }
+
+    .medico-portada h1 {
+        font-size: 30px;
+    }
+
+
+    /* PRESENTACION */
+
+    .medico-presentacion {
+        padding: 30px 20px 40px;
+    }
+
+    .medico-titulo {
+        gap: 10px;
+
+        margin-bottom: 30px;
+    }
+
+    .medico-titulo > i {
+        font-size: 24px;
+    }
+
+    .medico-titulo h2 {
+        font-size: 23px;
+    }
+
+    .medico-etiqueta {
+        font-size: 11px;
+    }
+
+    .medico-descripcion > p {
+        font-size: 16px;
+    }
+
+    .medico-resumen {
+        padding: 20px;
+    }
+
+    .medico-resumen li {
+        font-size: 16px;
+    }
+
+
+    /* DATOS */
+
+    .medico-datos {
+        padding: 30px 15px;
+    }
+
+    .medico-datos-grid {
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+    }
+
+    .medico-dato > i {
+        font-size: 42px;
+    }
+
+    .medico-dato h3 {
+        font-size: 40px;
+    }
+
+
+    /* SECCIONES */
+
+    .medico-certificado,
+    .medico-requisitos,
+    .medico-proceso,
+    .medico-evaluaciones,
+    .medico-vigencia {
+        padding: 35px 20px;
+    }
+
+    .medico-encabezado-seccion {
+        gap: 12px;
+    }
+
+    .medico-encabezado-seccion h2 {
+        font-size: 25px;
+    }
+
+    .medico-encabezado-seccion > i {
+        font-size: 28px;
+    }
+
+    .medico-texto-intro {
+        font-size: 16px;
+    }
+
+
+    /* TARJETAS */
+
+    .medico-certificado-grid,
+    .medico-requisitos-grid,
+    .medico-evaluaciones-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .medico-certificado-nota {
+        align-items: flex-start;
+
+        padding: 20px;
+
+        gap: 12px;
+    }
+
+    .medico-certificado-nota > i {
+        font-size: 30px;
+    }
+
+    .medico-certificado-nota h3 {
+        font-size: 22px;
+    }
+
+    .medico-certificado-nota p {
+        font-size: 16px;
+    }
+
+    .medico-requisito {
+        padding: 25px;
+    }
+
+
+    /* PASOS */
+
+    .medico-paso {
+        gap: 15px;
+
+        padding: 20px 15px;
+    }
+
+    .medico-paso-numero {
+        width: 40px;
+        height: 40px;
+
+        font-size: 19px;
+    }
+
+    .medico-paso-contenido h3 {
+        font-size: 21px;
+    }
+
+    .medico-paso-contenido p {
+        font-size: 16px;
+    }
+
+    .medico-pago-nota {
+        gap: 10px;
+
+        padding: 15px;
+    }
+
+    .medico-pago-nota strong {
+        font-size: 26px;
+    }
+
+    .medico-boton {
+        font-size: 13px;
+
+        padding: 13px 17px;
+    }
+
+
+    /* VIGENCIA */
+
+    .medico-vigencia-tiempo strong {
+        font-size: 85px;
+    }
+
+    .medico-vigencia > p,
+    .medico-vigencia-aviso p {
+        font-size: 16px;
+    }
+
+    .medico-vigencia-aviso {
+        padding: 20px;
+
+        gap: 12px;
+    }
+
+
+    /* FORMULARIO */
+
+    .medico-cita {
+        grid-template-columns: 1fr;
+    }
+
+    .medico-cita-imagen {
+        min-height: 430px;
+    }
+
+    .medico-cita-imagen img {
+        object-fit: contain;
+    }
+
+    .medico-cita-contenido {
+        padding: 35px 20px;
+    }
+
+    .medico-fila {
+        grid-template-columns: 1fr;
+    }
+
+    .medico-enviar {
+        font-size: 14px;
+    }
+
+    .medico-cita-contenido > p {
+        font-size: 16px;
+    }
+
+}
+
+
+/* =========================================
+   REDUCIR ANIMACIONES
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pagina-medico * {
+        transition: none !important;
+    }
+
+    .medico-prueba:hover,
+    .medico-imagen:hover img,
+    .medico-boton:hover,
+    .medico-enviar:hover,
+    .medico-whatsapp:hover {
+        transform: none;
+    }
+
+}

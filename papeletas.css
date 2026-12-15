@@ -1,0 +1,222 @@
+
+/* =====================================
+   ESCUELA DE MANEJO PARTNERS
+   FORMULARIO DE PAPELETAS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111111;
+    min-height: 100vh;
+    color: #111111;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    width: 100%;
+    background-color: #cc95c6;
+
+    padding: 15px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+/* LOGO ORIGINAL */
+
+.logo-partners {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-partners img {
+    display: block;
+    width: 230px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* VOLVER AL INICIO */
+
+.volver {
+    color: #000000;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.volver:hover {
+    color: #303b8c;
+}
+
+/* CONTENEDOR CENTRAL */
+
+.contenedor {
+    width: 100%;
+    min-height: calc(100vh - 110px);
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 45px 20px 65px;
+}
+
+/* TARJETA ROSADA */
+
+.formulario {
+    width: 100%;
+    max-width: 600px;
+
+    background-color: #cc95c6;
+
+    padding: 40px;
+    border-radius: 20px;
+
+    box-shadow: 0 12px 35px rgba(0,0,0,0.45);
+}
+
+/* TITULO */
+
+.formulario h1 {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    color: #303b8c;
+    margin-bottom: 15px;
+}
+
+/* DESCRIPCION */
+
+.descripcion {
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: center;
+
+    color: #222222;
+    margin-bottom: 30px;
+}
+
+/* FORMULARIO VERTICAL */
+
+#form-papeletas {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ETIQUETAS */
+
+#form-papeletas label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #111111;
+}
+
+/* CAMPOS */
+
+#form-papeletas input,
+#form-papeletas textarea {
+    display: block;
+
+    width: 100%;
+    padding: 14px 15px;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    background: #ffffff;
+    color: #111111;
+
+    border: 1px solid #ac7aa8;
+    border-radius: 8px;
+
+    outline: none;
+}
+
+/* ENFOQUE */
+
+#form-papeletas input:focus,
+#form-papeletas textarea:focus {
+    border-color: #303b8c;
+    box-shadow: 0 0 0 2px rgba(48,59,140,0.2);
+}
+
+/* AREA DE CONSULTA */
+
+#form-papeletas textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* BOTON NEGRO */
+
+#form-papeletas button {
+    width: 100%;
+
+    margin-top: 15px;
+    padding: 17px 15px;
+
+    background-color: #000000;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#form-papeletas button:hover {
+    background-color: #303b8c;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .encabezado {
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    .logo-partners img {
+        width: 160px;
+    }
+
+    .volver {
+        font-size: 12px;
+    }
+
+    .contenedor {
+        padding: 25px 15px 45px;
+    }
+
+    .formulario {
+        padding: 28px 20px;
+    }
+
+    .formulario h1 {
+        font-size: 23px;
+    }
+
+    .descripcion {
+        font-size: 14px;
+    }
+}

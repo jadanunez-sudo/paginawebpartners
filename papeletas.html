@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Consulta de Papeletas | PARTNERS</title>
+
+    <link rel="stylesheet" href="papeletas.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO CON LOGO -->
+    <header class="encabezado">
+
+        <a href="index.html" class="logo-partners">
+            <img src="img/logo.png"
+                 alt="Escuela de Manejo PARTNERS">
+        </a>
+
+        <a href="index.html" class="volver">
+            ← Volver al inicio
+        </a>
+
+    </header>
+
+    <!-- FORMULARIO -->
+    <main class="contenedor">
+
+        <section class="formulario">
+
+            <h1>CONSULTA DE PAPELETAS</h1>
+
+            <p class="descripcion">
+                Ingresa tus datos para recibir
+                asesoramiento sobre tus papeletas
+                o multas de tránsito.
+            </p>
+
+            <form id="form-papeletas">
+
+                <label for="nombre">
+                    Nombres y apellidos
+                </label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Ingresa tu nombre completo"
+                    required
+                >
+
+                <label for="dni">
+                    Número de DNI
+                </label>
+
+                <input
+                    type="text"
+                    id="dni"
+                    inputmode="numeric"
+                    pattern="[0-9]{8}"
+                    maxlength="8"
+                    placeholder="Ingresa tu DNI de 8 dígitos"
+                    required
+                >
+
+                <label for="telefono">
+                    Número de WhatsApp
+                </label>
+
+                <input
+                    type="tel"
+                    id="telefono"
+                    inputmode="numeric"
+                    pattern="[0-9]{9}"
+                    maxlength="9"
+                    placeholder="Ejemplo: 987654321"
+                    required
+                >
+
+                <label for="placa">
+                    Placa del vehículo
+                </label>
+
+                <input
+                    type="text"
+                    id="placa"
+                    maxlength="10"
+                    placeholder="Ejemplo: ABC-123"
+                    required
+                >
+
+                <label for="consulta">
+                    Describe tu consulta
+                </label>
+
+                <textarea
+                    id="consulta"
+                    rows="4"
+                    placeholder="Cuéntanos sobre tu papeleta o multa..."
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    ENVIAR CONSULTA POR WHATSAPP
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script>
+        document.getElementById("form-papeletas")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const nombre =
+                document.getElementById("nombre").value.trim();
+
+            const dni =
+                document.getElementById("dni").value.trim();
+
+            const telefono =
+                document.getElementById("telefono").value.trim();
+
+            const placa =
+                document.getElementById("placa").value.trim();
+
+            const consulta =
+                document.getElementById("consulta").value.trim();
+
+            const mensaje =
+                "Hola, Escuela de Manejo PARTNERS.\n" +
+                "Solicito asesoramiento sobre papeletas.\n\n" +
+                "Nombre: " + nombre + "\n" +
+                "DNI: " + dni + "\n" +
+                "WhatsApp: " + telefono + "\n" +
+                "Placa: " + placa + "\n" +
+                "Consulta: " + consulta;
+
+            const url =
+                "https://wa.me/51969398873?text=" +
+                encodeURIComponent(mensaje);
+
+            window.location.href = url;
+
+        });
+    </script>
+
+</body>
+</html>

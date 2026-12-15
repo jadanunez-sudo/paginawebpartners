@@ -1,0 +1,708 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Escuela de Manejo PARTNERS</title>
+
+    <!-- FUENTES -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Young+Serif&display=swap"
+          rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS ORIGINAL -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- ESTILOS NUEVOS DE SIMULACROS -->
+    <style>
+        .simulacros-partners {
+            width: 100%;
+            max-width: 2000px;
+            margin: 0 auto;
+            padding: 70px 20px;
+            background: #111111;
+            text-align: center;
+            scroll-margin-top: 80px;
+        }
+
+        .simulacros-contenedor {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 45px 30px;
+            background: #cc95c6;
+            border-radius: 22px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+        }
+
+        .simulacros-icono {
+            display: block;
+            font-size: 60px;
+            color: #303b8c;
+            margin-bottom: 16px;
+        }
+
+        .simulacros-partners h2 {
+            color: #111111;
+            font-family: "Young Serif", serif;
+            font-size: clamp(25px, 4vw, 42px);
+            margin-bottom: 14px;
+        }
+
+        .simulacros-partners h3 {
+            color: #303b8c;
+            font-family: "Outfit", sans-serif;
+            font-size: 27px;
+            margin-bottom: 20px;
+        }
+
+        .simulacros-partners p {
+            color: #222222;
+            font-family: "Outfit", sans-serif;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .boton-simulacro {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 28px 0 20px;
+            padding: 16px 30px;
+            background: #111111;
+            color: white;
+            border-radius: 10px;
+            text-decoration: none;
+            font-family: "Outfit", sans-serif;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .boton-simulacro:hover {
+            background: #303b8c;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .simulacros-partners .simulacros-lema {
+            font-size: 15px;
+            color: #303b8c;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .simulacros-partners {
+                padding: 45px 15px;
+            }
+
+            .simulacros-contenedor {
+                padding: 32px 18px;
+            }
+
+            .simulacros-partners p {
+                font-size: 16px;
+            }
+
+            .boton-simulacro {
+                width: 100%;
+                padding: 15px;
+                font-size: 15px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ===================================== -->
+    <!-- BARRA SUPERIOR -->
+    <!-- ===================================== -->
+
+    <div class="barra-superior">
+
+        <div class="info">
+            <i class="bi bi-geo-alt icono"></i>
+            <span>
+                Av. Carretera La Playa Los Delfines,
+                km 2.5 Ventanilla
+            </span>
+        </div>
+
+        <div class="info">
+            <img
+                src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/whatsapp.svg"
+                alt="WhatsApp"
+                class="whatsapp-icono">
+
+            <span>
+                969398873 - Call Center 24/7
+            </span>
+        </div>
+
+        <div class="info">
+            <i class="bi bi-clock icono"></i>
+            <span>
+                L-S: 7:00am-6:00pm |
+                D: 8:00am-5:00pm
+            </span>
+        </div>
+
+        <!-- REDES SOCIALES -->
+        <div class="redes">
+
+            <a href="https://www.facebook.com/partnerscars/reels/"
+               class="facebook"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Facebook">
+                <i class="bi bi-facebook"></i>
+            </a>
+
+            <a href="https://www.instagram.com/partnerscar.callao/"
+               class="instagram"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="https://www.tiktok.com/@partnerscar?lang=es"
+               class="tiktok"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="TikTok">
+                <i class="bi bi-tiktok"></i>
+            </a>
+
+        </div>
+    </div>
+
+    <!-- ===================================== -->
+    <!-- ENCABEZADO PRINCIPAL -->
+    <!-- ===================================== -->
+
+    <header>
+
+        <div class="logo">
+            <img src="img/LOGO.png"
+                 alt="Logo Escuela de Manejo PARTNERS">
+
+            <p>¡Aprobamos Contigo!</p>
+        </div>
+
+
+
+<!-- MENU DE NAVEGACION -->
+
+<nav>
+
+    <a href="index.html">INICIO</a>
+
+    <a href="nosotros.html">NOSOTROS</a>
+
+    <a href="servicios.html">SERVICIOS QUE OFRECEMOS</a>
+
+    <a href="testimonios.html">TESTIMONIOS</a>
+
+    <a href="contacto.html">CONTÁCTANOS</a>
+
+</nav>
+
+        </header>
+
+    <!-- ===================================== -->
+    <!-- CONTENIDO PRINCIPAL -->
+    <!-- ===================================== -->
+
+    <main id="inicio">
+
+        <!-- PORTADA -->
+        <section class="principal">
+
+            <div class="banner">
+
+                <img src="img/BANNER.png"
+                     alt="Escuela de Manejo PARTNERS">
+
+                <div class="banner-texto">
+
+                    <img src="img/letras.png"
+                         alt="Escuela Partners - Éxito Asegurado"
+                         class="titulo-banner">
+
+                </div>
+
+                <a href="https://wa.me/51969398873"
+                   class="boton-contacto"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    INSCRÍBETE
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ================================= -->
+        <!-- ESTADÍSTICAS -->
+        <!-- ================================= -->
+
+        <section class="estadisticas">
+
+            <div class="estadistica">
+                <h2 id="contador-alumnos">0</h2>
+                <p>ALUMNOS</p>
+            </div>
+
+            <div class="estadistica">
+                <h2>95%</h2>
+                <p>TASA DE APROBADOS</p>
+            </div>
+
+            <div class="estadistica">
+                <h2>100%</h2>
+                <p>SATISFACCIÓN</p>
+            </div>
+
+        </section>
+
+        <!-- ================================= -->
+        <!-- POR QUÉ ELEGIR PARTNERS -->
+        <!-- ================================= -->
+
+        <section class="beneficios" id="nosotros">
+
+            <h2 class="beneficios-titulo">
+                Somos Tu mejor opción, te decimos ¿Por qué?
+            </h2>
+
+            <div class="beneficios-contenedor">
+
+                <!-- BENEFICIO 1 -->
+                <div class="beneficio">
+
+                    <div class="beneficio-icono">
+                        <img src="img/instructores.png"
+                             alt="Instructores experimentados">
+                    </div>
+
+                    <h3>Instructores Experimentados</h3>
+
+                    <p>
+                        Nuestros instructores cuentan con
+                        experiencia en la enseñanza personalizada
+                        ayudando al practicante a ganar
+                        confianza y seguridad.
+                    </p>
+
+                </div>
+
+                <!-- BENEFICIO 2 -->
+                <div class="beneficio">
+
+                    <div class="beneficio-icono">
+                        <img src="img/tiempo perfecto.png"
+                             alt="Tiempo Perfecto">
+                    </div>
+
+                    <h3>Tiempo Perfecto</h3>
+
+                    <p>
+                        Nos adaptamos a tus tiempos para
+                        las clases de manejo.
+                    </p>
+
+                </div>
+
+                <!-- BENEFICIO 3 -->
+                <div class="beneficio">
+
+                    <div class="beneficio-icono">
+                        <img src="img/tarifa.png"
+                             alt="Tarifa Accesible">
+                    </div>
+
+                    <h3>Tarifa Accesible</h3>
+
+                    <p>
+                        Sabemos que el precio es importante,
+                        pero la calidad de la enseñanza lo
+                        es más. Mejores precios del mercado.
+                    </p>
+
+                </div>
+
+                <!-- BENEFICIO 4 -->
+                <div class="beneficio">
+
+                    <div class="beneficio-icono">
+                        <img src="img/formato de clases.png"
+                             alt="Formato Clases">
+                    </div>
+
+                    <h3>Formatos de Clases</h3>
+
+                    <p>
+                        Ofrecemos horas de
+                        prácticas de manejo en circuito
+                        alternos y oficiales en MARBAL o CONDUCAR.
+                    </p>
+
+                </div>
+
+                <!-- BENEFICIO 5 -->
+                <div class="beneficio">
+
+                    <div class="beneficio-icono">
+                        <img src="img/planes de pagos.png"
+                             alt="Planes de Pago">
+                    </div>
+
+                    <h3>Planes de Pago</h3>
+
+                    <p>
+                        Tú decides cuándo y cómo deseas pagar.
+                        Aceptamos todas las principales
+                        formas de pago (yape, plin, transferencia,
+                        tarjetas de Crédito y efectivo).
+                    </p>
+
+                </div>
+
+                <!-- BENEFICIO 6 -->
+                <div class="beneficio">
+
+                    <div class="beneficio-icono">
+                        <img src="img/calidad.png"
+                             alt="Calidad">
+                    </div>
+
+                    <h3>Calidad</h3>
+
+                    <p>
+                        Con nosotros, el examen de manejo apruebas
+                        a la primera. Más del 95% de nuestros
+                        alumnos aprueban a la primera.
+                    </p>
+
+                    <p>
+                        Las clases de manejo son en autos
+                        modernos y con el auto del examen
+                        de conducir.
+                    </p>
+
+                    <p>
+                        Más de 15,000 seguidores en nuestras
+                        redes no pueden estar equivocados.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- SECCIÓN TE ASESORAMOS EN -->
+        <!-- ===================================== -->
+
+       
+<!-- SECCIÓN: TE ASESORAMOS EN -->
+<section class="asesoramiento" id="servicios">
+
+    <h2 class="asesoramiento-titulo">
+        Te Asesoramos en:
+    </h2>
+
+    <div class="asesoramiento-contenedor">
+
+        <!-- TARJETA 1: PAPELETAS -->
+        <a href="papeletas.html" class="enlace-papeletas">
+            <div class="asesoria-card">
+
+                <div class="asesoria-icono">
+                    <img src="img/papeletas.png" alt="Papeletas">
+                </div>
+
+                <h3>Papeletas</h3>
+
+                <p>
+                    Te ayudamos con la gestión y resolución
+                    de tus multas de tránsito.
+                </p>
+
+            </div>
+        </a>
+
+        <!-- TARJETA 2: LUNAS POLARIZADAS -->
+        <div class="asesoria-card">
+
+            <div class="asesoria-icono">
+                <img src="img/lunas polarizadas.png"
+                     alt="Lunas Polarizadas">
+            </div>
+
+            <h3>Lunas Polarizadas</h3>
+
+            <p>
+                Asesoría completa sobre normativa
+                y polarizado de vehículos.
+            </p>
+
+        </div>
+
+        <!-- TARJETA 3: LICENCIA DE CONDUCIR -->
+        <div class="asesoria-card">
+
+            <div class="asesoria-icono">
+                <img src="img/licencia de conducir.png"
+                     alt="Licencia de Conducir">
+            </div>
+
+            <h3>Licencia de Conducir</h3>
+
+            <p>
+                Te guiamos en todo el proceso
+                de obtención y renovación.
+            </p>
+
+        </div>
+
+        <!-- TARJETA 4: SIMULACROS -->
+        <a href="https://jadanunez-sudo.github.io/appPARTNERS/"
+           class="enlace-simulacros">
+
+            <div class="asesoria-card">
+
+                <div class="asesoria-icono">
+                <img src="img/simulacro.png"
+                     alt="Licencia de Conducir">
+            </div>
+
+                <h3>Simulacros </h3>
+
+                <p>
+                    Practica las preguntas del examen
+                    de conocimientos y prepárate para
+                    obtener tu licencia de conducir.
+                </p>
+
+                <span class="simulacro-accion">
+                    INICIAR SIMULACRO
+                    <i class="bi bi-arrow-right-circle"></i>
+                </span>
+
+            </div>
+        </a>
+
+    </div>
+
+</section>
+
+    <!-- ===================================== -->
+    <!-- FOOTER PARTNERS -->
+    <!-- ===================================== -->
+
+    <footer class="footer" id="contacto">
+
+        <div class="footer-contenedor">
+
+            <!-- LOGO -->
+            <div class="footer-logo">
+
+                <img
+                    src="img/Logotipo rosa de escuela de manejo.png"
+                    alt="Escuela de Manejo PARTNERS"
+                    class="footer-imagen">
+
+            </div>
+
+            <!-- SERVICIOS -->
+            <div class="footer-servicios">
+
+                <h3>SERVICIOS</h3>
+
+                <ul>
+                    <li>Examen Médico</li>
+                    <li>Clases de Manejo</li>
+                    <li>Licencia Nueva A1</li>
+                    <li>Recategorizar licencia</li>
+                    <li>Revalidar licencia</li>
+                    <li>Cursos</li>
+                </ul>
+
+            </div>
+
+            <!-- CONTACTO -->
+            <div class="footer-contacto">
+
+                <h3>CONTÁCTANOS</h3>
+
+                <div class="footer-info">
+
+                    <i class="bi bi-geo-alt"></i>
+
+                    <p>
+                        Av. Carretera La Playa Los Delfines,
+                        km 2.5, Ventanilla
+                    </p>
+
+                </div>
+
+                <div class="footer-info">
+
+                    <i class="bi bi-whatsapp"></i>
+
+                    <a href="https://wa.me/51969398873"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        969398873 - Call Center 24/7
+
+                    </a>
+
+                </div>
+
+                <div class="footer-info">
+
+                    <i class="bi bi-clock"></i>
+
+                    <p>
+                        L-S: 7:00am - 6:00pm |
+                        D: 8:00am - 5:00pm
+                    </p>
+
+                </div>
+
+                <!-- REDES DEL FOOTER -->
+                <div class="footer-redes">
+
+                    <h3>SÍGUENOS</h3>
+
+                    <div class="footer-redes-iconos">
+
+                        <a href="https://www.facebook.com/partnerscars/reels/"
+                           class="facebook"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Facebook">
+
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/partnerscar.callao/"
+                           class="instagram"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Instagram">
+
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="https://www.tiktok.com/@partnerscar?lang=es"
+                           class="tiktok"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="TikTok">
+
+                            <i class="bi bi-tiktok"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- ===================================== -->
+    <!-- COPYRIGHT Y MÉTODOS DE PAGO -->
+    <!-- ===================================== -->
+
+    <div class="footer-copyright">
+
+        <p class="copyright-texto">
+
+            Copyright 2026 © Partners, Callao-Perú,
+            Todos los derechos reservados
+
+        </p>
+
+        <div class="footer-pagos">
+
+            <img src="img/imag1.png" alt="Método de pago 1"
+                 width="35" height="25">
+
+            <img src="img/imag2.png" alt="Método de pago 2"
+                 width="35" height="25">
+
+            <img src="img/imag3.png" alt="Método de pago 3"
+                 width="35" height="25">
+
+            <img src="img/imag4.png" alt="Método de pago 4"
+                 width="35" height="25">
+
+            <img src="img/imag5.png" alt="Método de pago 5"
+                 width="35" height="25">
+
+            <img src="img/imag6.png" alt="Método de pago 6"
+                 width="35" height="25">
+
+            <img src="img/imag7.png" alt="Método de pago 7"
+                 width="35" height="25">
+
+            <img src="img/imag8.png" alt="Método de pago 8"
+                 width="35" height="25">
+
+            <img src="img/imag9.png" alt="Método de pago 9"
+                 width="35" height="25">
+
+            <img src="img/imag10.png" alt="Método de pago 10"
+                 width="35" height="25">
+
+            <img src="img/imag11.png" alt="Método de pago 11"
+                 width="35" height="25">
+
+            <img src="img/imag12.png" alt="Método de pago 12"
+                 width="35" height="25">
+
+            <img src="img/imag13.png" alt="Método de pago 13"
+                 width="35" height="25">
+
+            <img src="img/imag14.png" alt="Método de pago 14"
+                 width="35" height="25">
+
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT ORIGINAL -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
